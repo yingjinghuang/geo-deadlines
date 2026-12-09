@@ -22,7 +22,7 @@ sources:
   - label: "Official UMD Geography doctoral admissions for Fall 2027"
     url: "https://geog.umd.edu/graduate/prospective-phd-students"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "College Park"
@@ -40,4 +40,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "Rechecked 17 November 2026: the official UMD Geographical Sciences prospective PhD page explicitly gives 15 December 2026, and Dr. Danghan Xie's original faculty profile invites interested students to reach out. The date is for departmental admission; no specific funding award or cutoff hour is promised."
+    note: "Rechecked 9 December 2026: the official UMD Geographical Sciences prospective PhD page explicitly gives 15 December 2026, and Dr. Danghan Xie's original faculty profile invites interested students to reach out. The date is for departmental admission; no specific funding award or cutoff hour is promised."
