@@ -16,7 +16,7 @@ sources:
   - label: "Official SSTD 2027 homepage and CFP timetable (updated 24 October 2026)"
     url: "https://sstdconf27.github.io/"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Raleigh"
@@ -29,14 +29,14 @@ deadlines:
   - id: round-1-abstract
     type: abstract
     label: "Round 1 Abstract Registration"
-    datetime: "2026-11-29T23:59:00-12:00"
+    datetime: "2026-12-13T23:59:00-12:00"
     timezone: "AoE"
     status: active
     primary: true
   - id: round-1-paper
     type: full_paper
     label: "Round 1 Full Paper"
-    datetime: "2026-12-06T23:59:00-12:00"
+    datetime: "2026-12-19T23:59:00-12:00"
     timezone: "AoE"
     status: active
   - id: round-2-abstract

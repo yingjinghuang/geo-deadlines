@@ -22,7 +22,7 @@ sources:
   - label: "Official EARSeL 2027 abstract submission page"
     url: "https://symposium.earsel.org/46th-symposium-Turin/?page_id=45"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-06-01"
   end: "2027-06-04"
@@ -45,12 +45,12 @@ deadlines:
   - id: abstract
     type: abstract
     label: "Abstract"
-    datetime: "2026-11-30"
+    datetime: "2026-12-08"
     precision: date
     timezone: null
     status: active
     primary: true
-    note: "Both official Important Dates and Abstract Submission pages rechecked 17 November 2026 agree on 30 November 2026. The earlier discrepancy with 15 November has been removed by the organizer. No exact hour or timezone is published."
+    note: "Official Important Dates and Abstract Submission pages rechecked 9 December 2026 state that the abstract deadline was postponed from 30 November to 8 December 2026. No exact hour or timezone is published."
   - id: acceptance
     type: notification
     label: "Abstract Acceptance"

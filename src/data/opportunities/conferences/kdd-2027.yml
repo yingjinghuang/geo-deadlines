@@ -22,7 +22,7 @@ sources:
   - label: "Official KDD 2027 FAQ"
     url: "https://kdd2027.kdd.org/frequently-asked-questions/"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-08-01"
   end: "2027-08-05"
@@ -58,14 +58,29 @@ deadlines:
   - id: cycle-2-abstract
     type: abstract
     label: "Cycle 2 Abstract"
-    datetime: TBD
-    timezone: null
+    datetime: "2027-01-18T23:59:00-12:00"
+    timezone: "AoE"
     status: active
-    note: "KDD confirms a second submission cycle in February 2027; the exact abstract deadline is still to be confirmed."
+    primary: true
+    note: "The current official KDD 2027 Research Track second-cycle CFP gives 18 January 2027, end of day Anywhere on Earth."
   - id: cycle-2-paper
     type: full_paper
     label: "Cycle 2 Paper"
-    datetime: TBD
+    datetime: "2027-01-25T23:59:00-12:00"
+    timezone: "AoE"
+    status: active
+    note: "The current official KDD 2027 Research Track second-cycle CFP gives 25 January 2027, end of day Anywhere on Earth."
+  - id: cycle-2-notification
+    type: notification
+    label: "Cycle 2 Notification"
+    datetime: "2027-05-03"
+    precision: date
     timezone: null
     status: active
-    note: "KDD confirms a second submission cycle in February 2027; the exact paper deadline is still to be confirmed."
+  - id: cycle-2-camera-ready
+    type: camera_ready
+    label: "Cycle 2 Camera-ready"
+    datetime: "2027-05-17"
+    precision: date
+    timezone: null
+    status: active

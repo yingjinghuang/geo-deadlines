@@ -28,7 +28,7 @@ sources:
   - label: "IAG/GGOS detailed session announcement confirming the HST cutoff"
     url: "https://geodesy.science/2026/call-for-abstracts-ggos-sessions-at-egu27-and-iugg-2027/"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-07-16"
   end: "2027-07-22"

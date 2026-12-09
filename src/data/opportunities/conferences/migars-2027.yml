@@ -25,7 +25,7 @@ sources:
   - label: "Official conference venue"
     url: "https://migars2027.org/conference-venue/"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-06-17"
   end: "2027-06-19"
@@ -41,11 +41,11 @@ deadlines:
   - id: "submission-opens"
     type: "other"
     label: "Paper Submission Opens"
-    datetime: "2026-12-01"
+    datetime: "2026-12-11"
     precision: "date"
     timezone: null
     status: "active"
-    note: "Announced opening date, not a cutoff. The CFP currently shows a placeholder for the CMT submission link."
+    note: "The current official Important Dates page states that paper submissions open on 11 December 2026. This is an opening milestone, not a cutoff."
   - id: "tutorial-workshop-proposal"
     type: "proposal"
     label: "Tutorial / Workshop Proposal"
@@ -62,7 +62,7 @@ deadlines:
     timezone: null
     status: "active"
     primary: true
-    note: "The original CFP invites papers of up to four pages. Submissions are scheduled to open 1 December 2026; the submission portal is not yet linked. No exact cutoff hour or timezone is published."
+    note: "The original CFP invites papers of up to four pages. Submissions open 11 December 2026; the submission portal is not yet linked. No exact cutoff hour or timezone is published."
   - id: "tutorial-workshop-notification"
     type: "notification"
     label: "Tutorial / Workshop Notification"

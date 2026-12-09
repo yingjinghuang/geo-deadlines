@@ -3,7 +3,7 @@ short_name: "Human-Centric AgMS 2027"
 type: "workshop"
 series: "Human-Centric AgMS"
 year: 2027
-description: "AAAI-27 workshop on AI agents for vehicles, fleet and traffic coordination, traveler services and trustworthy urban mobility. A one-day, in-person workshop on 22 February 2027, as assigned in the current AAAI-27 workshop schedule. Contributions are non-archival."
+description: "AAAI-27 workshop on AI agents for vehicles, fleet and traffic coordination, traveler services and trustworthy urban mobility. The current workshop site places the one-day in-person workshop on 22 or 23 February 2027, with the exact day still to be confirmed. Contributions are non-archival."
 scope: "adjacent"
 topics:
   - "mobility"
@@ -21,7 +21,7 @@ sources:
   - label: "AAAI accepted workshop program, including AgMS AoE cutoff"
     url: "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: "in_person"
   city: "Montréal"
@@ -30,23 +30,20 @@ location:
   venue: "Palais des congrès de Montréal"
 organizations:
   - "AAAI"
-event:
-  start: "2027-02-22"
-  end: "2027-02-22"
 deadlines:
   - id: "paper"
     type: "workshop_paper"
     label: "Workshop Contribution"
-    datetime: "2026-11-20T23:59:00-12:00"
+    datetime: "2026-12-25T23:59:00-05:00"
     precision: "datetime"
-    timezone: "AoE"
+    timezone: "America/Toronto"
     status: "active"
     primary: true
-    note: "AAAI's current workshop program rechecked 27 November 2026 lists Human-Centric AgMS as W4 on 22 February and confirms the 20 November submission / 2 December notification schedule. Research, position, dataset, benchmark and systems/demo reports are limited to four pages excluding references."
+    note: "The current workshop CFP rechecked 9 December 2026 sets the submission deadline to 25 December 2026 at 11:59 PM US and Canada Eastern Time. Research, position, dataset, benchmark and systems/demo reports are limited to four pages excluding references."
   - id: "notification"
     type: "notification"
     label: "Acceptance Notification"
-    datetime: "2026-12-02"
+    datetime: "2027-01-02"
     precision: "date"
     timezone: null
     status: "active"

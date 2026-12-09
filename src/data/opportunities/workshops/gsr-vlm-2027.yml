@@ -18,7 +18,7 @@ sources:
   - label: "AAAI accepted workshop program"
     url: "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/"
     kind: "official"
-last_verified: "2026-11-17"
+last_verified: "2026-12-09"
 location:
   mode: "in_person"
   city: "Montréal"
@@ -34,12 +34,12 @@ deadlines:
   - id: "paper"
     type: "workshop_paper"
     label: "Long / Short / Position Paper"
-    datetime: "2026-11-19T23:59:00-12:00"
+    datetime: "2026-11-20T23:59:00-12:00"
     precision: "datetime"
     timezone: "AoE"
     status: "active"
     primary: true
-    note: "The workshop's own call explicitly gives 19 November 2026 and states all dates use AoE (UTC−12). Use this workshop-specific deadline rather than the generic AAAI 20 November timetable. AAAI's current 27 November workshop program confirms GSR-VLM as W18 on 22 February, but the workshop-specific dates page could not be re-retrieved, so last_verified remains 17 November."
+    note: "The workshop site rechecked 9 December 2026 gives 20 November 2026 and states all submission dates use AoE (UTC−12). The earlier stored 19 November date is superseded."
   - id: "notification"
     type: "notification"
     label: "Final Notification"

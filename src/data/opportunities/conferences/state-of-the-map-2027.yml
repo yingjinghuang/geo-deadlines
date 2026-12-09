@@ -21,7 +21,10 @@ sources:
   - label: "OpenStreetMap Foundation State of the Map Organizing Committee"
     url: "https://osmfoundation.org/wiki/StateoftheMap_Organizing_Committee"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
+event:
+  start: "2027-07-02"
+  end: "2027-07-04"
 location:
   mode: in_person
   city: "Bogotá"
@@ -38,4 +41,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "OpenStreetMap 2027 wiki confirms Bogotá as host but lists conference and science-track submission dates as TBD. The host bid deadline extension to August 1, 2026 was for prospective organizers, not researchers."
+    note: "OpenStreetMap officially confirms Bogotá and the 2–4 July 2027 conference dates. The programme and research-submission deadlines remain unannounced; the earlier host-bid deadline was for prospective organizers, not researchers."

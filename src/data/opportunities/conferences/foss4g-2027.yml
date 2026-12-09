@@ -19,7 +19,10 @@ sources:
   - label: "Official OSGeo event listing"
     url: "https://www.osgeo.org/events/foss4g-2027/"
     kind: official
-last_verified: "2026-11-27"
+  - label: "Official FOSS4G 2027 Travel Grant Programme"
+    url: "https://2027.foss4g.org/attend/travel-grant-program/"
+    kind: official
+last_verified: "2026-12-09"
 event:
   start: "2027-08-23"
   end: "2027-08-29"
@@ -46,3 +49,11 @@ deadlines:
     status: active
     primary: true
     note: "The host, venue, and conference dates are official; the 2027 call for presentations/papers and submission deadlines have not yet been announced."
+  - id: travel-grant
+    type: other
+    label: "Travel Grant Application"
+    datetime: "2027-01-31"
+    precision: date
+    timezone: null
+    status: active
+    note: "The official Travel Grant Programme opened on 2 December 2026 and closes on 31 January 2027."

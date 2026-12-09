@@ -29,7 +29,7 @@ sources:
   - label: "Runder Tisch GIS current job board linking to the TU Graz original"
     url: "https://www.rundertischgis.de/jobboerse/"
     kind: announcement
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Graz"

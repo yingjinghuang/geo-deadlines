@@ -21,7 +21,7 @@ sources:
   - label: "Official live Pretalx submission call and exact UTC cutoff"
     url: "https://pretalx.earthmonitor.org/geomorphometry-conference-2027/cfp"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-05-31"
   end: "2027-06-03"
@@ -38,12 +38,12 @@ deadlines:
   - id: "initial-abstract"
     type: "abstract"
     label: "Initial Abstract / Presentation Proposal"
-    datetime: "2026-12-01T23:59:00+00:00"
-    precision: "datetime"
-    timezone: "UTC"
+    datetime: "2026-12-08"
+    precision: "date"
+    timezone: null
     status: "active"
     primary: true
-    note: "The live Pretalx call explicitly allows proposals until 1 December 2026 23:59 UTC."
+    note: "The current OpenGeoHub conference page prominently announces an extension of the first-phase abstract deadline to 8 December 2026. The page still contains a stale lower-page 1 December line, so the emphasized extension is treated as canonical; no new exact cutoff time is published."
   - id: "accepted-full-paper"
     type: "full_paper"
     label: "Four-page Paper for Accepted Abstracts"

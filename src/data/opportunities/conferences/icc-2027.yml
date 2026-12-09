@@ -18,7 +18,7 @@ sources:
   - label: "Official ICC 2027 call for papers"
     url: "https://icc2027.org/call-for-papers/"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-07-18"
   end: "2027-07-23"
@@ -42,7 +42,7 @@ deadlines:
   - id: abstract
     type: abstract
     label: "Abstract"
-    datetime: "2026-12-01"
+    datetime: "2026-12-16"
     precision: date
     timezone: null
     status: active

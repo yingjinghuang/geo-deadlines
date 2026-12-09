@@ -19,7 +19,7 @@ sources:
   - label: "AAAI accepted workshop program and submission link"
     url: "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: "in_person"
   city: "Montréal"
@@ -41,10 +41,11 @@ deadlines:
   - id: "notification"
     type: "notification"
     label: "Acceptance Notification"
-    datetime: "2026-12-02"
+    datetime: "2026-12-09"
     precision: "date"
     timezone: null
     status: "active"
+    note: "The workshop site rechecked 9 December 2026 shows the notification date extended from 2 December to 9 December 2026 (AoE)."
 parent:
   name: "AAAI 2027"
   url: "https://aaai.org/conference/aaai/aaai-27/"
