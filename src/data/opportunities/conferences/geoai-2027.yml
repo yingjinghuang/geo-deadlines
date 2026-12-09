@@ -24,7 +24,7 @@ sources:
   - label: Official GeoAI 2027 call, submission routes and exact AoE deadlines
     url: https://2027.geoaiconference.org/call-for-papers/
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-06-29"
   end: "2027-07-02"
@@ -43,7 +43,7 @@ deadlines:
     datetime: "2027-01-08T23:59:00-12:00"
     timezone: AoE
     status: active
-    note: Up to 1,000 words; organizer says the email submission address is coming soon.
+    note: "Official GeoAI 2027 CFP rechecked 9 December 2026 confirms 8 January 2027 at 23:59 AoE (UTC−12). Proposals are up to 1,000 words; the submission email address is still listed as coming soon."
   - id: paper
     type: abstract
     label: Extended Abstract
@@ -51,14 +51,14 @@ deadlines:
     timezone: AoE
     status: active
     primary: true
-    note: 800–1,200 words; accepted abstracts appear in Zenodo proceedings. The EasyChair link and templates are not yet available, so this verifies the announced cutoff rather than an operational submission portal.
+    note: "Official GeoAI 2027 CFP rechecked 9 December 2026 confirms 22 January 2027 at 23:59 AoE (UTC−12). Extended abstracts are 800–1,200 words; accepted abstracts appear in Zenodo proceedings. The EasyChair link is still listed as coming soon."
   - id: published-article
     type: paper
     label: Published-article Summary
     datetime: "2027-01-22T23:59:00-12:00"
     timezone: AoE
     status: active
-    note: 300–600-word summary of a peer-reviewed journal/conference paper published in 2025–2027; a presentation route, not submission of a new full paper.
+    note: "Official GeoAI 2027 CFP rechecked 9 December 2026 confirms the published-article summary route shares the 22 January 2027, 23:59 AoE (UTC−12) deadline. The route uses a 300–600-word summary of a peer-reviewed 2025–2027 paper."
   - id: notification
     type: notification
     label: Acceptance Notification
