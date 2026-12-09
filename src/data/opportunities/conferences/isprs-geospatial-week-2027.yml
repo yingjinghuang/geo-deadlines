@@ -27,7 +27,7 @@ sources:
   - label: Official GSW scope and integrated ISRSE-41 component
     url: https://gsw2027.pl/about.html
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-09-19"
   end: "2027-09-24"
@@ -47,7 +47,7 @@ deadlines:
     precision: date
     timezone: null
     status: active
-    note: "Extended from 30 September 2026 to 30 October 2026, per the official ISPRS announcement and GSW call. The GSW overview page is inconsistent; use its dedicated calls page."
+    note: "Rechecked 9 December 2026: the dedicated official Calls page and the ISPRS deadline-extension announcement support 30 October 2026 for workshop proposals. The GSW homepage still shows an inconsistent 1 October value, so the dedicated Calls page remains canonical for this milestone."
   - id: full-paper
     type: full_paper
     label: "Full Paper (ISPRS Annals)"
@@ -56,7 +56,7 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "Official GSW author timeline; submission system is scheduled to open 1 December 2026. Exact cutoff time and timezone are not published."
+    note: "Official GSW Calls page rechecked 9 December 2026: submission opened 1 December 2026 and the full-paper deadline remains 15 April 2027. Exact cutoff time and timezone are not published."
   - id: extended-abstract
     type: abstract
     label: "Extended Abstract (ISPRS Archives / Abstract-only)"
@@ -64,7 +64,7 @@ deadlines:
     precision: date
     timezone: null
     status: active
-    note: "Official GSW author timeline; exact submission time and timezone are not published."
+    note: "Official GSW Calls page rechecked 9 December 2026: the extended-abstract deadline remains 15 May 2027. Exact submission time and timezone are not published."
   - id: notification
     type: notification
     label: "Author Notification"

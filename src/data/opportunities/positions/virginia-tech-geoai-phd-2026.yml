@@ -23,7 +23,7 @@ sources:
   - label: "Official Virginia Tech Geography graduate admission requirements"
     url: "https://geography.vt.edu/academics/gea/geo-admission-req.html"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Blacksburg"
@@ -36,10 +36,10 @@ organizations:
 deadlines:
   - id: priority-application
     type: application
-    label: "Priority Application"
+    label: "Fall Admission / Funding Priority"
     datetime: "2027-01-15"
     precision: date
     timezone: null
     status: active
     primary: true
-    note: "Rechecked 27 November 2026: the original PI website advertises fully funded Fall 2027 GeoAI PhD recruitment. Virginia Tech Geography lists 15 January for admission materials, corresponding to 15 January 2027 for this intake. This is a departmental application milestone, not a separately confirmed final deadline for the specific RA award."
+    note: "Rechecked 9 December 2026: Virginia Tech Geography states that applicants should apply on or before 15 January for full consideration for fall admission and funding. This is a departmental priority milestone, not a separately advertised hard cutoff for the specific PI recruitment."

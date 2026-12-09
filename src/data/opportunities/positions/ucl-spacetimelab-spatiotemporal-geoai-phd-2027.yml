@@ -3,7 +3,7 @@ short_name: UCL SpaceTimeLab GeoAI PhD
 type: position
 position_category: phd
 year: 2027
-description: UCL SpaceTimeLab invites PhD expressions of interest for Spring or Autumn 2027 in geospatial foundation models, sustainable cities, mobility safety and geospatial representation learning. Prospective supervisors include Tao Cheng, James Haworth and Konstantin Klemmer. Self-funded and competitive scholarship routes are available; this announcement is not a guaranteed funded studentship.
+description: UCL SpaceTimeLab welcomes prospective PhD applicants in spatiotemporal AI, GeoAI and related geospatial research. The original 2027 supervisor expression-of-interest round has passed, but the lab continues to direct applicants to the formal UCL Civil, Environmental and Geomatic Engineering postgraduate-research route. This is not a guaranteed funded studentship.
 scope: core
 topics:
   - geoai
@@ -20,7 +20,13 @@ sources:
   - label: Original SpaceTimeLab 2027 PhD recruitment announcement
     url: https://uk.linkedin.com/company/spacetimelab
     kind: announcement
-last_verified: "2026-11-27"
+  - label: Official UCL CEGE postgraduate research programme
+    url: https://www.ucl.ac.uk/engineering/civil-environmental-geomatic-engineering/study/postgraduate-research/civil-environmental-and-geomatic-engineering-mphilphd
+    kind: official
+  - label: Official UCL graduate prospectus for the CEGE research degree
+    url: https://www.ucl.ac.uk/prospective-students/graduate/research-degrees/civil-environmental-geomatic-engineering-mphil-phd
+    kind: official
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: London
@@ -38,5 +44,13 @@ deadlines:
     precision: date
     timezone: null
     status: active
+    note: The original SpaceTimeLab announcement used 3 December 2026 for its supervisor expression-of-interest round. This milestone has passed, but the lab's current UCL page continues to welcome prospective PhD applications through the formal CEGE route.
+  - id: october-2027-programme-application
+    type: application
+    label: "October 2027 Programme Application"
+    datetime: "2027-06-30T17:00:00+01:00"
+    precision: datetime
+    timezone: "Europe/London"
+    status: active
     primary: true
-    note: The lab original announcement gives 3 December 2026. Email a CV and a 1–2 page research proposal to the proposed supervisor. This is the lab expression-of-interest deadline; admission and competitive scholarship processes have their own requirements. No closing time is stated.
+    note: "Rechecked 9 December 2026 against UCL's current 2027/28 postgraduate-research application information: applications for an October 2027 start close on 30 June 2027 at 17:00 UK time. UCL states applications are accepted on a rolling basis and recommends applying at least three months before the preferred start date."

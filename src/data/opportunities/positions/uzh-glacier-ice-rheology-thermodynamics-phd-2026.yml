@@ -10,13 +10,16 @@ topics:
 - remote-sensing
 website: https://jobs.uzh.ch/job-vacancies/phd-position-in-large-scale-in-situ-experiments-on-glacier-ice-rheology-and-thermodynamics-funded-for-4-years/82f7bcd9-e8cc-44c2-829f-6d31ac92b99c
 sources:
+  - label: "Official UZH Department of Geography open positions"
+    url: "https://www.geo.uzh.ch/en/department/Open-Positions.html"
+    kind: official
 - label: Official UZH LISERT PhD vacancy
   url: https://jobs.uzh.ch/job-vacancies/phd-position-in-large-scale-in-situ-experiments-on-glacier-ice-rheology-and-thermodynamics-funded-for-4-years/82f7bcd9-e8cc-44c2-829f-6d31ac92b99c
   kind: official
 - label: Current UZH Geography open positions
   url: https://www.geo.uzh.ch/en/services/open-positions.html
   kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: Zurich
@@ -33,7 +36,8 @@ deadlines:
   datetime: TBD
   timezone: null
   status: active
-  note: >-
+    primary: true
+    note: "Rechecked 9 December 2026: the current UZH Department of Geography Open Positions page still lists this four-year glacier-ice-rheology and thermodynamics PhD. No fixed application deadline is published, so TBD is a verified representation rather than missing data."
     Rechecked 27 November 2026: the PhD remains listed on the current UZH Geography open-positions page;
     the original university advert has an Apply now link and asks for a cover letter, CV and transcripts.
     Employment start is by agreement. No fixed application deadline or explicit rolling-until-filled policy is published.

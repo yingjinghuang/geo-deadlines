@@ -2,14 +2,14 @@
 
 ## Result and scope
 
-This pass completes a source-by-source review or attempted recheck of the entire GeoDeadlines catalog as it stood at the start of 9 December 2026. The day began from the **213-record** catalog reported by the freshness audit. The same-day preliminary pass removed eight concluded recruitment records; the full pass then reviewed the remaining records and removed thirteen more concluded recruitment records.
+This pass completes a source-by-source review or attempted recheck of the entire GeoDeadlines catalog as it stood at the start of 9 December 2026. The day began from the **213-record** catalog reported by the freshness audit. The same-day preliminary pass removed eight concluded recruitment records; the full pass and its same-day follow-up then reviewed the remaining records and removed fifteen more concluded recruitment records.
 
 Final outcome:
 
-- **173 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
-- **19 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
-- **21 recruitment records** were removed after hard cutoffs / closure evidence made them no longer appropriate for the live recruitment catalog.
-- The resulting live catalog contains **192 records: 43 conferences, 6 workshops, 72 journal special issues and 71 recruitment opportunities**.
+- **186 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
+- **4 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
+- **23 recruitment records** were removed after hard cutoffs / closure evidence made them no longer appropriate for the live recruitment catalog.
+- The resulting live catalog contains **190 records: 43 conferences, 6 workshops, 72 journal special issues and 69 recruitment opportunities**.
 - No verification timestamp was bulk-advanced without a source review.
 
 Historical conference, workshop and journal calls remain when their dates are useful and source-supported. Recruitment records are treated differently: confirmed concluded searches are removed from the live YAML while remaining recoverable through Git history.
@@ -31,8 +31,11 @@ Historical conference, workshop and journal calls remain when their dates are us
 - **Transactions in GIS** — the calls on geohazard technologies, disease outbreaks / healthcare allocation, and AI-based human behavior / urban environments now use the publisher's extended **31 March 2027** manuscript deadline.
 - **Cal Poly Pomona UAS Autonomy + GIS faculty** — replaced the obsolete hard-deadline interpretation with the current employer wording: **31 October 2026 first consideration**, while later applications may still be reviewed at the search committee's discretion.
 - **Geoinformatics Research Days 2027** — completed the official milestone set: session proposals open **2 November 2026**, deadline **27 November**, acceptance **4 December**; abstract submissions open **9 December**, deadline **8 February 2027**, acceptance **8 March**; registration opens **8 March**, presenter registration deadline **2 April**, registration closes **26 April**; conference remains **10–12 May 2027**.
+- **International Journal of Digital Earth — Advancing GeoAI** — corrected the manuscript deadline from the erroneous **31 December 2026** to **31 August 2026**, based on current guest-editor announcements tied to the official Taylor & Francis collection.
+- **UCL SpaceTimeLab GeoAI PhD** — retained the passed **3 December 2026** supervisor-expression-of-interest milestone and added the current formal UCL route for an October 2027 start, closing **30 June 2027 at 17:00 UK time**.
+- **IAMO TransMoP postdoc** and **University of Twente GPR/utility-mapping EngD** — removed from the live recruitment catalog after rechecking their hard final deadlines (**15 November** and **27 November 2026**, respectively) and finding no official extension.
 
-## Recruitment removals — 21
+## Recruitment removals — 23
 
 1. `rice-muse-multimodal-graph-ai-earth-systems-postdoc-2026`
 2. `gfz-forest-carbon-earth-observation-atmospheric-constraints-phd-2026`
@@ -55,32 +58,19 @@ Historical conference, workshop and journal calls remain when their dates are us
 19. `rihn-ecoip-land-use-remote-sensing-geospatial-researcher-2026`
 20. `uftm-cartography-remote-sensing-temporary-faculty-2026`
 21. `umd-satellite-remote-sensing-research-position-2026`
+22. `iamo-transmop-land-degradation-remote-sensing-postdoc-2026`
+23. `twente-gpr-utility-mapping-ai-engd-2026`
 
 These removals are live-catalog maintenance decisions, not deletion of the historical evidence: every removed YAML remains recoverable through Git history.
 
-## Retained unresolved records — 19
+## Retained unresolved records — 4
 
-The records below were explicitly revisited but did not meet the standard required to advance `last_verified`. Typical reasons include inaccessible primary pages, a current page that no longer reproduces the stored deadline, or conflicting official material.
+These four records were rechecked on 9 December 2026 but still do not meet the repository's standard for advancing `last_verified`:
 
-- `annals-gis-geographical-principles-2026`
-- `astad-2027`
-- `ceus-geoai-spatial-data-science-fire-research-2026`
-- `dlr-geoai-multilingual-geoparsing-researcher-2026`
-- `iamo-transmop-land-degradation-remote-sensing-postdoc-2026`
-- `iccv-2027`
-- `ijde-advancing-geoai-2026`
-- `ijgis-critical-challenges-geoai-2026`
-- `ijgis-ethics-geospatial-ai-2026`
-- `isprs-geospatial-week-2027`
-- `kth-geospatial-ai-earth-observation-postdoctoral-researcher-2026`
-- `sjsu-urban-regional-spatial-data-analysis-assistant-professor-2026`
-- `twente-gpr-utility-mapping-ai-engd-2026`
-- `ucl-spacetimelab-spatiotemporal-geoai-phd-2027`
-- `uiuc-geoai-geospatial-computing-phd-2026`
-- `umd-satellite-data-geospatial-visualization-software-developer-2026`
-- `utah-state-remote-sensing-geoai-postdoctoral-fellows-2026`
-- `uzh-glacier-ice-rheology-thermodynamics-phd-2026`
-- `virginia-tech-geoai-phd-2026`
+- `dlr-geoai-multilingual-geoparsing-researcher-2026` — the current DLR jobs portal is live, but the original requisition detail could not be reproducibly retrieved and current secondary copies disagree about the closing date/current status. The previous official verification is therefore retained.
+- `iccv-2027` — the official ICCV 2027 site currently contradicts itself on the event range (**3–7 October** in the conference header versus **2–8 October** in the venue text), and the main research-paper submission deadline has not yet been published. Workshop and demo calls are available, but the core conference record remains unresolved.
+- `kth-geospatial-ai-earth-observation-postdoctoral-researcher-2026` — the ISPRS-hosted recruitment PDF remains accessible but gives no application deadline, and the role is not reproduced on the current KTH vacancies list. The evidence is insufficient to establish that the informal/email recruitment is still open.
+- `utah-state-remote-sensing-geoai-postdoctoral-fellows-2026` — the role was previously verified as review-from-16-November and open until filled, but the official USU iCIMS detail could not be retrieved in the 9 December recheck. Current mirrors reproduce the earlier employer text, but secondary copies are intentionally insufficient to advance `last_verified`.
 
 ## Complete item-by-item audit matrix
 
@@ -117,7 +107,7 @@ The records below were explicitly revisited but did not meet the standard requir
 | [icml-2027](../src/data/opportunities/conferences/icml-2027.yml) | Verified / rechecked 2026-12-09 |
 | [igarss-2027](../src/data/opportunities/conferences/igarss-2027.yml) | Verified / rechecked 2026-12-09 |
 | [iocgm-2027](../src/data/opportunities/conferences/iocgm-2027.yml) | Verified / rechecked 2026-12-09 |
-| [isprs-geospatial-week-2027](../src/data/opportunities/conferences/isprs-geospatial-week-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [isprs-geospatial-week-2027](../src/data/opportunities/conferences/isprs-geospatial-week-2027.yml) | Verified / rechecked 2026-12-09 |
 | [iugg-2027](../src/data/opportunities/conferences/iugg-2027.yml) | Verified / rechecked 2026-12-09 |
 | [jisdm-2027](../src/data/opportunities/conferences/jisdm-2027.yml) | Verified / rechecked 2026-12-09 |
 | [jurse-2027](../src/data/opportunities/conferences/jurse-2027.yml) | Verified / rechecked 2026-12-09 |
@@ -137,7 +127,7 @@ The records below were explicitly revisited but did not meet the standard requir
 | Record | Outcome |
 | --- | --- |
 | [agri-ai-2027](../src/data/opportunities/workshops/agri-ai-2027.yml) | Verified + corrected 2026-12-09 |
-| [astad-2027](../src/data/opportunities/workshops/astad-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [astad-2027](../src/data/opportunities/workshops/astad-2027.yml) | Verified / rechecked 2026-12-09 |
 | [fosdem-geospatial-2027](../src/data/opportunities/workshops/fosdem-geospatial-2027.yml) | Verified / rechecked 2026-12-09 |
 | [geoai-2026](../src/data/opportunities/workshops/geoai-2026.yml) | Verified / rechecked 2026-12-09 |
 | [gsr-vlm-2027](../src/data/opportunities/workshops/gsr-vlm-2027.yml) | Verified + corrected 2026-12-09 |
@@ -147,11 +137,11 @@ The records below were explicitly revisited but did not meet the standard requir
 
 | Record | Outcome |
 | --- | --- |
-| [annals-gis-geographical-principles-2026](../src/data/opportunities/special-issues/annals-gis-geographical-principles-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [annals-gis-geographical-principles-2026](../src/data/opportunities/special-issues/annals-gis-geographical-principles-2026.yml) | Verified / rechecked 2026-12-09 |
 | [applied-sciences-geoai-rainfall-geohazard-risk-2027](../src/data/opportunities/special-issues/applied-sciences-geoai-rainfall-geohazard-risk-2027.yml) | Verified / rechecked 2026-12-09 |
 | [bdes-geoai-earth-surface-environmental-change-2027](../src/data/opportunities/special-issues/bdes-geoai-earth-surface-environmental-change-2027.yml) | Verified / rechecked 2026-12-09 |
 | [ceus-digital-twins-ai-healthy-sustainable-cities-2025](../src/data/opportunities/special-issues/ceus-digital-twins-ai-healthy-sustainable-cities-2025.yml) | Verified / rechecked 2026-12-09 |
-| [ceus-geoai-spatial-data-science-fire-research-2026](../src/data/opportunities/special-issues/ceus-geoai-spatial-data-science-fire-research-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [ceus-geoai-spatial-data-science-fire-research-2026](../src/data/opportunities/special-issues/ceus-geoai-spatial-data-science-fire-research-2026.yml) | Verified / rechecked 2026-12-09 |
 | [ceus-open-urban-data-science-2026](../src/data/opportunities/special-issues/ceus-open-urban-data-science-2026.yml) | Verified / rechecked 2026-12-09 |
 | [environments-geoai-foundation-model-earth-observation-2027](../src/data/opportunities/special-issues/environments-geoai-foundation-model-earth-observation-2027.yml) | Verified / rechecked 2026-12-09 |
 | [epb-geogames-2026](../src/data/opportunities/special-issues/epb-geogames-2026.yml) | Verified / rechecked 2026-12-09 |
@@ -161,7 +151,7 @@ The records below were explicitly revisited but did not meet the standard requir
 | [gisrs-urban-remote-sensing-environment-2027](../src/data/opportunities/special-issues/gisrs-urban-remote-sensing-environment-2027.yml) | Verified / rechecked 2026-12-09 |
 | [gisrs-vlm-remote-sensing-imagery-2027](../src/data/opportunities/special-issues/gisrs-vlm-remote-sensing-imagery-2027.yml) | Verified / rechecked 2026-12-09 |
 | [gsis-spatiotemporal-intelligence-foundation-models-2027](../src/data/opportunities/special-issues/gsis-spatiotemporal-intelligence-foundation-models-2027.yml) | Verified / rechecked 2026-12-09 |
-| [ijde-advancing-geoai-2026](../src/data/opportunities/special-issues/ijde-advancing-geoai-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [ijde-advancing-geoai-2026](../src/data/opportunities/special-issues/ijde-advancing-geoai-2026.yml) | Verified + corrected 2026-12-09 |
 | [ijde-urban-environmental-intelligence-2027](../src/data/opportunities/special-issues/ijde-urban-environmental-intelligence-2027.yml) | Verified / rechecked 2026-12-09 |
 | [ijgi-3d-gis-comprehensive-model-2027](../src/data/opportunities/special-issues/ijgi-3d-gis-comprehensive-model-2027.yml) | Verified / rechecked 2026-12-09 |
 | [ijgi-equitable-geospatial-intelligence-2027](../src/data/opportunities/special-issues/ijgi-equitable-geospatial-intelligence-2027.yml) | Verified / rechecked 2026-12-09 |
@@ -175,8 +165,8 @@ The records below were explicitly revisited but did not meet the standard requir
 | [ijgi-llm4gis-2026](../src/data/opportunities/special-issues/ijgi-llm4gis-2026.yml) | Verified / rechecked 2026-12-09 |
 | [ijgi-spatial-data-science-knowledge-discovery-2027](../src/data/opportunities/special-issues/ijgi-spatial-data-science-knowledge-discovery-2027.yml) | Verified / rechecked 2026-12-09 |
 | [ijgi-urban-digital-twins-2026](../src/data/opportunities/special-issues/ijgi-urban-digital-twins-2026.yml) | Verified / rechecked 2026-12-09 |
-| [ijgis-critical-challenges-geoai-2026](../src/data/opportunities/special-issues/ijgis-critical-challenges-geoai-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
-| [ijgis-ethics-geospatial-ai-2026](../src/data/opportunities/special-issues/ijgis-ethics-geospatial-ai-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [ijgis-critical-challenges-geoai-2026](../src/data/opportunities/special-issues/ijgis-critical-challenges-geoai-2026.yml) | Verified / rechecked 2026-12-09 |
+| [ijgis-ethics-geospatial-ai-2026](../src/data/opportunities/special-issues/ijgis-ethics-geospatial-ai-2026.yml) | Verified / rechecked 2026-12-09 |
 | [jpcch-geocomputation-geoai-community-health-2027](../src/data/opportunities/special-issues/jpcch-geocomputation-geoai-community-health-2027.yml) | Verified / rechecked 2026-12-09 |
 | [jstars-ai-remote-sensing-image-compression-2027](../src/data/opportunities/special-issues/jstars-ai-remote-sensing-image-compression-2027.yml) | Verified / rechecked 2026-12-09 |
 | [jstars-ap-garss-2026-special-issue-2027](../src/data/opportunities/special-issues/jstars-ap-garss-2026-special-issue-2027.yml) | Verified / rechecked 2026-12-09 |
@@ -243,7 +233,6 @@ The records below were explicitly revisited but did not meet the standard requir
 | [hku-iearth-geospatial-ai-earth-observation-postdoc-research-assistants-2026](../src/data/opportunities/positions/hku-iearth-geospatial-ai-earth-observation-postdoc-research-assistants-2026.yml) | Verified / rechecked 2026-12-09 |
 | [hku-transport-urban-spatial-data-science-postdoc-2026](../src/data/opportunities/positions/hku-transport-urban-spatial-data-science-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
 | [hkust-gz-3d-gis-cim-ai-recruitment-2026](../src/data/opportunities/positions/hkust-gz-3d-gis-cim-ai-recruitment-2026.yml) | Verified / rechecked 2026-12-09 |
-| [iamo-transmop-land-degradation-remote-sensing-postdoc-2026](../src/data/opportunities/positions/iamo-transmop-land-degradation-remote-sensing-postdoc-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
 | [idaho-health-geography-gis-assistant-professor-2026](../src/data/opportunities/positions/idaho-health-geography-gis-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [kth-geospatial-ai-earth-observation-postdoctoral-researcher-2026](../src/data/opportunities/positions/kth-geospatial-ai-earth-observation-postdoctoral-researcher-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
 | [kth-urban-regional-studies-gis-postdoc-2026](../src/data/opportunities/positions/kth-urban-regional-studies-gis-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
@@ -257,27 +246,26 @@ The records below were explicitly revisited but did not meet the standard requir
 | [polyu-smart-cities-urban-informatics-research-assistant-professor-2026](../src/data/opportunities/positions/polyu-smart-cities-urban-informatics-research-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [polyu-space-edge-computing-research-assistant-professor-2026](../src/data/opportunities/positions/polyu-space-edge-computing-research-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [polyu-urban-climate-remote-sensing-geoai-postdocs-2026](../src/data/opportunities/positions/polyu-urban-climate-remote-sensing-geoai-postdocs-2026.yml) | Verified / rechecked 2026-12-09 |
-| [sjsu-urban-regional-spatial-data-analysis-assistant-professor-2026](../src/data/opportunities/positions/sjsu-urban-regional-spatial-data-analysis-assistant-professor-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [sjsu-urban-regional-spatial-data-analysis-assistant-professor-2026](../src/data/opportunities/positions/sjsu-urban-regional-spatial-data-analysis-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [south-dakota-mines-gis-teaching-faculty-2026](../src/data/opportunities/positions/south-dakota-mines-gis-teaching-faculty-2026.yml) | Verified / rechecked 2026-12-09 |
 | [sron-atmospheric-satellite-remote-sensing-postdoc-2026](../src/data/opportunities/positions/sron-atmospheric-satellite-remote-sensing-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
 | [stanford-climate-science-assistant-professor-2026](../src/data/opportunities/positions/stanford-climate-science-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [ttu-earth-observation-ai-phd-2026](../src/data/opportunities/positions/ttu-earth-observation-ai-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [tugraz-geoinformation-phd-2026](../src/data/opportunities/positions/tugraz-geoinformation-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [turku-forest-biodiversity-remote-sensing-postdoc-2026](../src/data/opportunities/positions/turku-forest-biodiversity-remote-sensing-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
-| [twente-gpr-utility-mapping-ai-engd-2026](../src/data/opportunities/positions/twente-gpr-utility-mapping-ai-engd-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
 | [uci-hydrology-remote-sensing-postdoc-2026](../src/data/opportunities/positions/uci-hydrology-remote-sensing-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
-| [ucl-spacetimelab-spatiotemporal-geoai-phd-2027](../src/data/opportunities/positions/ucl-spacetimelab-spatiotemporal-geoai-phd-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [ucl-spacetimelab-spatiotemporal-geoai-phd-2027](../src/data/opportunities/positions/ucl-spacetimelab-spatiotemporal-geoai-phd-2027.yml) | Verified + current application route updated 2026-12-09 |
 | [uf-coastal-water-remote-sensing-geospatial-analysis-assistant-professor-2026](../src/data/opportunities/positions/uf-coastal-water-remote-sensing-geospatial-analysis-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uf-gator-dggs-postdoc-2026](../src/data/opportunities/positions/uf-gator-dggs-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uf-gator-geoai-dggs-phd-2026](../src/data/opportunities/positions/uf-gator-geoai-dggs-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uf-remote-sensing-assistant-associate-professor-2026](../src/data/opportunities/positions/uf-remote-sensing-assistant-associate-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uh-manoa-spatial-statistics-geoai-assistant-professor-2026](../src/data/opportunities/positions/uh-manoa-spatial-statistics-geoai-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
-| [uiuc-geoai-geospatial-computing-phd-2026](../src/data/opportunities/positions/uiuc-geoai-geospatial-computing-phd-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [uiuc-geoai-geospatial-computing-phd-2026](../src/data/opportunities/positions/uiuc-geoai-geospatial-computing-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uliege-earth-system-modelling-remote-sensing-faculty-2026](../src/data/opportunities/positions/uliege-earth-system-modelling-remote-sensing-faculty-2026.yml) | Verified / rechecked 2026-12-09 |
 | [umass-amherst-remote-sensing-systems-assistant-professor-2026](../src/data/opportunities/positions/umass-amherst-remote-sensing-systems-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [umd-coastal-geomorphology-remote-sensing-phd-2026](../src/data/opportunities/positions/umd-coastal-geomorphology-remote-sensing-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [umd-land-modeling-satellite-data-assimilation-postdoc-2026](../src/data/opportunities/positions/umd-land-modeling-satellite-data-assimilation-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
-| [umd-satellite-data-geospatial-visualization-software-developer-2026](../src/data/opportunities/positions/umd-satellite-data-geospatial-visualization-software-developer-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [umd-satellite-data-geospatial-visualization-software-developer-2026](../src/data/opportunities/positions/umd-satellite-data-geospatial-visualization-software-developer-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uncg-urban-economic-geography-assistant-professor-2026](../src/data/opportunities/positions/uncg-urban-economic-geography-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [uottawa-urban-sustainability-assistant-professor-2026](../src/data/opportunities/positions/uottawa-urban-sustainability-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
 | [upei-hydroterra-ai-earth-observation-environmental-data-science-phd-2026](../src/data/opportunities/positions/upei-hydroterra-ai-earth-observation-environmental-data-science-phd-2026.yml) | Verified / rechecked 2026-12-09 |
@@ -290,8 +278,8 @@ The records below were explicitly revisited but did not meet the standard requir
 | [utah-state-remote-sensing-geoai-postdoctoral-fellows-2026](../src/data/opportunities/positions/utah-state-remote-sensing-geoai-postdoctoral-fellows-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
 | [utoronto-geographic-data-science-teaching-faculty-2026](../src/data/opportunities/positions/utoronto-geographic-data-science-teaching-faculty-2026.yml) | Verified / rechecked 2026-12-09 |
 | [utoronto-urban-environmental-remote-sensing-assistant-professor-2026](../src/data/opportunities/positions/utoronto-urban-environmental-remote-sensing-assistant-professor-2026.yml) | Verified / rechecked 2026-12-09 |
-| [uzh-glacier-ice-rheology-thermodynamics-phd-2026](../src/data/opportunities/positions/uzh-glacier-ice-rheology-thermodynamics-phd-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
-| [virginia-tech-geoai-phd-2026](../src/data/opportunities/positions/virginia-tech-geoai-phd-2026.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [uzh-glacier-ice-rheology-thermodynamics-phd-2026](../src/data/opportunities/positions/uzh-glacier-ice-rheology-thermodynamics-phd-2026.yml) | Verified / rechecked 2026-12-09 |
+| [virginia-tech-geoai-phd-2026](../src/data/opportunities/positions/virginia-tech-geoai-phd-2026.yml) | Verified / rechecked 2026-12-09 |
 | [wsl-dense-green-health-urban-gis-environmental-social-science-postdoc-2026](../src/data/opportunities/positions/wsl-dense-green-health-urban-gis-environmental-social-science-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
 | [wsl-hydrasense-forest-water-optical-microwave-remote-sensing-postdoc-2026](../src/data/opportunities/positions/wsl-hydrasense-forest-water-optical-microwave-remote-sensing-postdoc-2026.yml) | Verified / rechecked 2026-12-09 |
 | [wsl-spatial-planning-qgis-urban-sprawl-research-assistant-2026](../src/data/opportunities/positions/wsl-spatial-planning-qgis-urban-sprawl-research-assistant-2026.yml) | Verified / rechecked 2026-12-09 |

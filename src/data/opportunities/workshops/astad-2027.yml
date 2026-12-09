@@ -21,7 +21,7 @@ sources:
   - label: "AAAI workshop timetable and AoE policy"
     url: "https://aaai.org/conference/aaai/aaai-27/workshops-call/"
     kind: "official"
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: "in_person"
   city: "Montréal"
@@ -40,7 +40,7 @@ deadlines:
     timezone: "AoE"
     status: "active"
     primary: true
-    note: "ASTAD's original call states 20 November; the official AAAI workshop timetable specifies Anywhere on Earth (UTC−12) for workshop deadlines. Papers may contain seven pages plus two reference pages."
+    note: "Rechecked 9 December 2026 against the official McGill ASTAD page and AAAI-27 workshop programme: workshop papers were due 20 November 2026 at 23:59 AoE, with notification on 2 December 2026. Papers may contain seven pages plus two reference pages."
   - id: "notification"
     type: "notification"
     label: "Author Notification"

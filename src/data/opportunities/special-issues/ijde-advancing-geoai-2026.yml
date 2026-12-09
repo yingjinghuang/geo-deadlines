@@ -13,7 +13,7 @@ sources:
   - label: "Official Taylor & Francis article collection"
     url: "https://callforpapers.taylorandfrancis.com/article_collections/advancing-geoai-from-machine-learning-to-foundation-models-for-explainable-and-generative-geospatial-intelligence/"
     kind: publisher
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 guest_editors:
   - name: "Ali Mansourian"
   - name: "Maria A. Brovelli"
@@ -23,7 +23,8 @@ deadlines:
   - id: manuscript
     type: special_issue_manuscript
     label: "Manuscript"
-    datetime: "2026-12-31"
+    datetime: "2026-08-31"
     precision: date
     timezone: null
     status: active
+    note: "Corrected 9 December 2026: current guest-editor announcements linked to the official Taylor & Francis collection give 31 August 2026 as the manuscript deadline. The previously stored 31 December date was incorrect; this call is retained as a historical collection."

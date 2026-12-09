@@ -14,7 +14,7 @@ sources:
   - label: "Official San José State University faculty vacancy 560948"
     url: "https://jobs.sjsu.edu/en-us/job/560948/assistant-professor-of-economics-urbanregional-spatial-data-analysis"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "San José"
@@ -26,10 +26,10 @@ organizations:
 deadlines:
   - id: application
     type: application
-    label: "Application"
+    label: "Published Application Deadline"
     datetime: "2026-10-15"
     precision: date
     timezone: null
     status: active
     primary: true
-    note: "Rechecked 27 November 2026: the official SJSU posting continues to state 15 October 2026 as the Application Deadline. Although the page still renders an Apply now control, it does not state that late applications are accepted or that the search is open until filled. The prior speculative TBD late-application milestone has therefore been removed."
+    note: "Rechecked 9 December 2026 on the current official SJSU vacancy: it still states an Application Deadline of 15 October 2026 and still renders an Apply now control. Because the employer does not publish an open-until-filled or late-application policy, the stored deadline remains the published hard date rather than inventing a later cutoff."

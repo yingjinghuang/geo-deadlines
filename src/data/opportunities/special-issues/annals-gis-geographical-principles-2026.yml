@@ -13,7 +13,7 @@ sources:
   - label: "Official Taylor & Francis special issue call"
     url: "https://callforpapers.taylorandfrancis.com/special_issues/geographical-principles-in-the-new-era-of-spatial-analysis-and-modeling/"
     kind: publisher
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 guest_editors:
   - name: "Guiming Zhang"
   - name: "Di Zhu"
@@ -31,9 +31,9 @@ deadlines:
     note: "Abstracts should be emailed to the guest editors by this date; invited authors then submit full manuscripts."
   - id: manuscript
     type: special_issue_manuscript
-    label: "Manuscript"
+    label: "Invited Manuscript"
     datetime: "2026-12-31"
     precision: date
     timezone: null
     status: active
-    note: "Rechecked 27 November 2026: Taylor & Francis still lists this call on the Annals of GIS journal page and the CPGIS/guest-editor announcement confirms 31 December 2026. This is an invitation-stage manuscript date for authors selected after the 31 August abstract step, not evidence of unrestricted new manuscript intake."
+    note: "Rechecked 9 December 2026: the current Annals of GIS calls page still lists this collection, and the original guest-editor/CPGIS announcement confirms 31 December 2026 for full manuscripts. This is an invitation-stage deadline for authors selected after the 31 August abstract step, not unrestricted new manuscript intake."

@@ -13,7 +13,7 @@ sources:
   - label: "Official Taylor & Francis call for papers"
     url: "https://callforpapers.taylorandfrancis.com/special_issues/ethics-in-geospatial-ai-and-data-science/"
     kind: publisher
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 guest_editors:
   - name: "Shaowen Wang"
   - name: "Peter Kedron"
@@ -28,9 +28,9 @@ deadlines:
     status: active
   - id: manuscript
     type: special_issue_manuscript
-    label: "Manuscript"
+    label: "Invited Manuscript"
     datetime: "2026-12-31"
     precision: date
     timezone: null
     status: active
-    note: "Invitation-stage manuscript deadline: the publisher invites full papers only after the abstract stage (2026-09-30). The abstract deadline has passed; this date is not evidence of unrestricted new manuscript intake."
+    note: "Rechecked 9 December 2026: the current IJGIS call-for-papers listing still carries this special issue, with 31 December 2026 as the invited-manuscript deadline following the 30 September abstract stage. This is not unrestricted new manuscript intake."

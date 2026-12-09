@@ -20,7 +20,7 @@ sources:
   - label: "Official Illinois GGIS Fall 2027 admissions and funding information"
     url: "https://ggis.illinois.edu/academics/graduate-programs/apply"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Urbana-Champaign"
@@ -39,4 +39,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "Rechecked 17 November 2026: the original lab page invites prospective GeoAI PhD students, and the GGIS department explicitly gives 15 December 2026 for Fall 2027 applications. This is the departmental admissions deadline; a specific current funded lab award is not independently confirmed. No cutoff hour is published."
+    note: "Rechecked 9 December 2026: the current Geospatial Computing and Society Lab page invites prospective PhD students and directs applicants to Illinois GGIS, whose official Fall 2027 page states that research-based Master's and PhD applications close on 15 December 2026. The department also states that applying by this date places research applicants in the admission and funding consideration pool."
