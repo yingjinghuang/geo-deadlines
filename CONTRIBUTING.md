@@ -1,5 +1,7 @@
 # Contributing
 
+> AI agents maintaining this repository must also follow the default maintenance workflow in [AGENTS.md](AGENTS.md).
+
 Thank you for improving GeoDeadlines. Accurate sources and honest precision matter more than dataset size.
 
 1. Fork the repository and create a branch.
