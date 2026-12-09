@@ -1,0 +1,62 @@
+title: "10th International Conference on Geoinformatics and Data Analysis"
+short_name: "ICGDA 2027"
+type: conference
+series: "International Conference on Geoinformatics and Data Analysis"
+year: 2027
+description: "International conference on geoinformatics, GIS, remote sensing, spatial data analysis, CyberGIS, cartography, geospatial big data and related data-driven geographic applications."
+scope: core
+topics:
+  - giscience
+  - spatial-data-science
+  - remote-sensing
+  - cartography
+  - spatial-computing
+website: "https://www.icgda.org/"
+sources:
+  - label: "Official ICGDA 2027 website and important dates"
+    url: "https://www.icgda.org/"
+    kind: official
+last_verified: "2026-12-09"
+event:
+  start: "2027-04-05"
+  end: "2027-04-07"
+location:
+  mode: in_person
+  city: "Paris"
+  country: "France"
+  country_code: "FR"
+organizations:
+  - "Ecole Centrale de Marseille"
+  - "Aix Marseille University"
+  - "Palacky University"
+deadlines:
+  - id: paper
+    type: full_paper
+    label: "Paper Submission"
+    datetime: "2026-12-20"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "The official conference website publishes a calendar date only; no exact cutoff time or timezone is stated."
+  - id: notification
+    type: notification
+    label: "Acceptance Notification"
+    datetime: "2027-01-20"
+    precision: date
+    timezone: null
+    status: active
+  - id: registration
+    type: registration
+    label: "Registration"
+    datetime: "2027-01-30"
+    precision: date
+    timezone: null
+    status: active
+  - id: camera-ready
+    type: camera_ready
+    label: "Camera-ready Paper"
+    datetime: "2027-01-30"
+    precision: date
+    timezone: null
+    status: active

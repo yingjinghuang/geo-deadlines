@@ -1,0 +1,40 @@
+title: "Funded PhD Opportunities — GeoAI and Earth System Science for Carbon-Water Ecosystem Services"
+short_name: "UF Carbon-Water GeoAI PhD"
+type: position
+position_category: phd
+year: 2026
+description: "Two funded Fall 2027 PhD opportunities at the University of Florida integrating Earth observations, field and sensor data, process-based biophysical modelling and artificial intelligence to study carbon-water ecosystem services across spatial and temporal scales."
+scope: core
+topics:
+  - geoai
+  - earth-observation
+  - remote-sensing
+  - spatial-data-science
+  - climate
+  - sustainability
+  - machine-learning
+website: "https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/"
+sources:
+  - label: "Official UF Ecosystem Service and Geospatial AI Lab recruiting page"
+    url: "https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/"
+    kind: official
+last_verified: "2026-12-09"
+location:
+  mode: in_person
+  city: "Gainesville"
+  country: "United States"
+  country_code: "US"
+organizations:
+  - "University of Florida"
+  - "UF/IFAS"
+  - "Ecosystem Service and Geospatial AI Lab"
+deadlines:
+  - id: application
+    type: application
+    label: "PhD Application"
+    datetime: "2026-12-31"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "The lab's current recruiting page gives 31 December 2026 for Fall 2027 applicants and identifies Chang Zhao and Jiangxiao Qiu as advisors."

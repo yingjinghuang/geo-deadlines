@@ -1,0 +1,34 @@
+title: "Technologies, Methods, and Applications of Geospatial Artificial Intelligence"
+type: special_issue
+year: 2027
+description: "Information Geography special issue focused broadly on technologies, methods and applications of geospatial artificial intelligence."
+scope: core
+topics:
+  - geoai
+  - giscience
+  - spatial-data-science
+  - machine-learning
+journal:
+  name: "Information Geography"
+  short_name: "Information Geography"
+  publisher: "Elsevier"
+website: "https://www.sciencedirect.com/browse/calls-for-papers"
+sources:
+  - label: "Official ScienceDirect call-for-papers index"
+    url: "https://www.sciencedirect.com/browse/calls-for-papers"
+    kind: publisher
+last_verified: "2026-12-09"
+guest_editors:
+  - name: "Xiao Huang"
+  - name: "Cai Wu"
+  - name: "Zheng Zhang"
+  - name: "Yu Liu"
+deadlines:
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript"
+    datetime: "2027-07-31"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

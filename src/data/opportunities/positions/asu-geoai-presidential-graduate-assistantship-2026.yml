@@ -1,0 +1,38 @@
+title: "Presidential Graduate Assistantships — GeoAI"
+short_name: "ASU GeoAI PGA"
+type: position
+position_category: phd
+year: 2026
+description: "Arizona State University's School of Geographical Sciences and Urban Planning is recruiting two doctoral students for Fall 2027 through its Presidential Graduate Assistantship program, prioritizing GeoAI, deep learning, remote-sensing image analysis, multimodal modelling and disaster-resilience applications."
+scope: core
+topics:
+  - geoai
+  - giscience
+  - remote-sensing
+  - spatial-data-science
+  - machine-learning
+  - urban
+website: "https://sgsup.asu.edu/PGA"
+sources:
+  - label: "Official ASU School of Geographical Sciences and Urban Planning PGA page"
+    url: "https://sgsup.asu.edu/PGA"
+    kind: official
+last_verified: "2026-12-09"
+location:
+  mode: in_person
+  city: "Tempe"
+  country: "United States"
+  country_code: "US"
+organizations:
+  - "Arizona State University"
+  - "School of Geographical Sciences and Urban Planning"
+deadlines:
+  - id: application
+    type: application
+    label: "PhD / PGA Application"
+    datetime: "2026-12-15"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "The official SGSUP PGA page states a 15 December 2026 application deadline for Fall 2027 and says two doctoral students are being recruited in GeoAI."

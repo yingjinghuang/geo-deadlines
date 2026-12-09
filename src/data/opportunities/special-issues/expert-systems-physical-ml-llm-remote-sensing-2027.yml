@@ -1,0 +1,34 @@
+title: "Physical Machine Learning and Large Language Models for Remote Sensing and Earth Observation"
+type: special_issue
+year: 2027
+description: "Expert Systems call on physics-informed and hybrid machine learning, geospatial foundation models, LLMs/VLMs, multimodal Earth-observation learning, agentic AI and trustworthy remote-sensing analysis."
+scope: core
+topics:
+  - remote-sensing
+  - earth-observation
+  - geoai
+  - machine-learning
+  - spatial-data-science
+journal:
+  name: "Expert Systems"
+  short_name: "Expert Systems"
+  publisher: "Wiley"
+website: "https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001228"
+sources:
+  - label: "Official Wiley call for papers"
+    url: "https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001228"
+    kind: publisher
+last_verified: "2026-12-09"
+guest_editors:
+  - name: "Wenchao Zhang"
+  - name: "Yongze Song"
+  - name: "Jiaxin Li"
+deadlines:
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript"
+    datetime: "2027-02-28"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

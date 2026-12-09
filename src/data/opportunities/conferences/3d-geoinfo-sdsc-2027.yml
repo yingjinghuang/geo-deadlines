@@ -1,0 +1,84 @@
+title: "22nd 3D GeoInfo Conference & 11th Smart Data and Smart Cities Conference"
+short_name: "3D GeoInfo | SDSC 2027"
+type: conference
+series: "3D GeoInfo / Smart Data and Smart Cities"
+year: 2027
+description: "Joint 2027 edition of the 3D GeoInfo and Smart Data and Smart Cities conferences, covering 3D/4D geoinformation, BIM-GIS integration, urban digital twins, spatial databases, GeoAI, mobility, urban analytics and smart-city geospatial infrastructures."
+scope: core
+topics:
+  - giscience
+  - geoai
+  - spatial-data-science
+  - spatial-databases
+  - urban
+  - mobility
+  - geovisualization
+website: "https://georabat2027.com/"
+sources:
+  - label: "Official 3D GeoInfo | SDSC 2027 website and key deadlines"
+    url: "https://georabat2027.com/"
+    kind: official
+last_verified: "2026-12-09"
+event:
+  start: "2027-10-04"
+  end: "2027-10-08"
+location:
+  mode: in_person
+  city: "Rabat"
+  country: "Morocco"
+  country_code: "MA"
+  venue: "IAV Hassan II"
+organizations:
+  - "International Society for Photogrammetry and Remote Sensing"
+  - "Urban Data Management Society"
+  - "IAV Hassan II"
+deadlines:
+  - id: extended-abstract
+    type: abstract
+    label: "Extended Abstract"
+    datetime: "2027-04-09"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "The organizer currently lists 9 April 2027 as a provisional (TBC) deadline. Recheck before submission."
+  - id: full-paper
+    type: full_paper
+    label: "Full Paper (ISPRS Annals)"
+    datetime: "2027-04-09"
+    precision: date
+    timezone: null
+    status: active
+    note: "The organizer currently lists 9 April 2027 as a provisional (TBC) deadline. Recheck before submission."
+  - id: notification
+    type: notification
+    label: "Acceptance Notification"
+    datetime: "2027-06-18"
+    precision: date
+    timezone: null
+    status: active
+    note: "Provisional (TBC) organizer date."
+  - id: camera-ready
+    type: camera_ready
+    label: "Camera-ready Paper"
+    datetime: "2027-07-23"
+    precision: date
+    timezone: null
+    status: active
+    note: "Provisional (TBC) organizer date."
+  - id: early-registration
+    type: registration
+    label: "Early-bird Registration"
+    datetime: "2027-07-20"
+    precision: date
+    timezone: null
+    status: active
+    note: "Provisional (TBC) organizer date."
+  - id: author-registration
+    type: registration
+    label: "Author Registration"
+    datetime: "2027-09-06"
+    precision: date
+    timezone: null
+    status: active
+    note: "Provisional (TBC) organizer date."

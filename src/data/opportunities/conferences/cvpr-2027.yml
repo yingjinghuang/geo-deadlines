@@ -22,10 +22,16 @@ sources:
   - label: "Official CVPR 2027 workshop proposal call"
     url: "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops"
     kind: official
+  - label: "Official CVPR 2027 tutorial proposal call"
+    url: "https://cvpr.thecvf.com/Conferences/2027/CallForTutorials"
+    kind: official
+  - label: "Official CVPR 2027 dates and deadlines"
+    url: "https://cvpr.thecvf.com/Conferences/2027/Dates"
+    kind: official
 last_verified: "2026-12-09"
 event:
   start: "2027-06-20"
-  end: "2027-06-25"
+  end: "2027-06-24"
 location:
   mode: in_person
   city: "Seattle"
@@ -44,6 +50,21 @@ deadlines:
     status: active
     url: "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops"
     note: "Workshop-organizer proposal; separate from workshop-paper intake."
+  - id: tutorial-proposal
+    type: proposal
+    label: "Tutorial Proposal"
+    datetime: "2027-01-12T07:59:00+00:00"
+    precision: datetime
+    timezone: "UTC"
+    status: active
+    note: "The official CVPR 2027 tutorial call gives 11 January 2027 at 11:59 PM PST; the central dates page expresses the same instant as 12 January 2027 at 07:59 UTC."
+  - id: tutorial-notification
+    type: notification
+    label: "Tutorial Proposal Notification"
+    datetime: "2027-02-15"
+    precision: date
+    timezone: null
+    status: active
   - id: paper-registration
     type: paper_registration
     label: "Paper Registration"
