@@ -3,7 +3,7 @@ short_name: "ICCV 2027"
 type: conference
 series: "IEEE/CVF International Conference on Computer Vision"
 year: 2027
-description: "A flagship computer-vision conference with strong relevance to geospatial computer vision, remote sensing, multimodal representation learning, spatial understanding, and foundation models."
+description: "A flagship computer-vision conference with strong relevance to geospatial computer vision, remote sensing, multimodal representation learning, spatial understanding, and foundation models. ICCV 2027 workshops are scheduled for 3–4 October and demonstrations for 5–7 October, matching the conference header range of 3–7 October 2027."
 scope: adjacent
 topics:
   - computer-vision
@@ -25,7 +25,13 @@ sources:
   - label: Official ICCV 2027 dedicated dates page
     url: https://iccv.thecvf.com/Conferences/2027/Dates
     kind: official
-last_verified: "2026-11-04"
+  - label: "Official ICCV 2027 workshop call"
+    url: "https://iccv.thecvf.com/Conferences/2027/CallForWorkshops"
+    kind: official
+  - label: "Official ICCV 2027 demonstrations call"
+    url: "https://iccv.thecvf.com/Conferences/2027/CallForDemos"
+    kind: official
+last_verified: "2026-12-09"
 event:
   start: "2027-10-03"
   end: "2027-10-07"
@@ -39,11 +45,43 @@ organizations:
   - "IEEE Computer Society"
   - "Computer Vision Foundation"
 deadlines:
-  # The dedicated timetable says Oct 3–7; the homepage venue paragraph still says Oct 2–8. The reason for the discrepancy is not stated.
   - id: full-paper
     type: full_paper
-    label: "Paper Submission"
+    label: "Main Conference Paper Submission"
     datetime: TBD
     timezone: null
     status: active
-    note: "Rechecked 27 November 2026: no ICCV 2027 paper submission deadline is published yet. The official homepage still gives 3–7 October 2027 in its conference header while the venue paragraph says 2–8 October. The stored 3–7 October event range follows the more specific conference header, but the organizer has not reconciled the conflicting range; the previous successful verification date is therefore retained."
+    note: "Rechecked 9 December 2026: ICCV 2027 has not yet published the main research-paper submission deadline. TBD is therefore the verified current state."
+  - id: workshop-proposal
+    type: proposal
+    label: "Workshop Proposal"
+    datetime: "2027-02-17T23:59:00-12:00"
+    precision: datetime
+    timezone: "AoE"
+    status: active
+    primary: true
+    note: "Official ICCV 2027 Call for Workshops: proposals are due 17 February 2027 Anywhere on Earth."
+  - id: workshop-notification
+    type: notification
+    label: "Workshop Proposal Notification"
+    datetime: "2027-03-24"
+    precision: date
+    timezone: null
+    status: active
+    note: "Official workshop call lists notification on 24 March 2027."
+  - id: demo-submission
+    type: demo
+    label: "Demo Submission"
+    datetime: "2027-07-15"
+    precision: date
+    timezone: null
+    status: active
+    note: "Official ICCV 2027 Demonstrations call lists 15 July 2027 as the demo submission due date."
+  - id: demo-notification
+    type: notification
+    label: "Demo Acceptance Notification"
+    datetime: "2027-08-15"
+    precision: date
+    timezone: null
+    status: active
+    note: "Official ICCV 2027 Demonstrations call lists 15 August 2027 as the demo acceptance notification date."
