@@ -6,8 +6,8 @@ This pass completes a source-by-source review or attempted recheck of the entire
 
 Final outcome:
 
-- **169 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
-- **23 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
+- **170 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
+- **22 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
 - **21 recruitment records** were removed after hard cutoffs / closure evidence made them no longer appropriate for the live recruitment catalog.
 - The resulting live catalog contains **192 records: 43 conferences, 6 workshops, 72 journal special issues and 71 recruitment opportunities**.
 - No verification timestamp was bulk-advanced without a source review.
@@ -57,7 +57,7 @@ Historical conference, workshop and journal calls remain when their dates are us
 
 These removals are live-catalog maintenance decisions, not deletion of the historical evidence: every removed YAML remains recoverable through Git history.
 
-## Retained unresolved records — 23
+## Retained unresolved records — 22
 
 The records below were explicitly revisited but did not meet the standard required to advance `last_verified`. Typical reasons include inaccessible primary pages, a current page that no longer reproduces the stored deadline, or conflicting official material.
 
@@ -66,7 +66,6 @@ The records below were explicitly revisited but did not meet the standard requir
 - `astad-2027`
 - `ceus-geoai-spatial-data-science-fire-research-2026`
 - `dlr-geoai-multilingual-geoparsing-researcher-2026`
-- `geoai-2027`
 - `geoinformatics-research-days-2027`
 - `gisruk-2027`
 - `iamo-transmop-land-degradation-remote-sensing-postdoc-2026`
@@ -106,7 +105,7 @@ The records below were explicitly revisited but did not meet the standard requir
 | [foss4g-2026](../src/data/opportunities/conferences/foss4g-2026.yml) | Verified / rechecked 2026-12-09 |
 | [foss4g-2027](../src/data/opportunities/conferences/foss4g-2027.yml) | Verified + corrected 2026-12-09 |
 | [geo-week-2027](../src/data/opportunities/conferences/geo-week-2027.yml) | Verified / rechecked 2026-12-09 |
-| [geoai-2027](../src/data/opportunities/conferences/geoai-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [geoai-2027](../src/data/opportunities/conferences/geoai-2027.yml) | Verified / rechecked 2026-12-09 |
 | [geoinformatics-research-days-2027](../src/data/opportunities/conferences/geoinformatics-research-days-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
 | [geomorphometry-2027](../src/data/opportunities/conferences/geomorphometry-2027.yml) | Verified + corrected 2026-12-09 |
 | [geoprocessing-2027](../src/data/opportunities/conferences/geoprocessing-2027.yml) | Verified / rechecked 2026-12-09 |
