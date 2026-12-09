@@ -1,0 +1,43 @@
+title: "Postdoctoral Researcher — Geoinformatics, Earth Observation and Agentic GeoAI"
+short_name: "Aalborg Agentic GeoAI + EO Postdoc"
+type: position
+position_category: postdoc
+year: 2026
+description: "Two-year Aalborg University postdoctoral position in the Geoinformatics and Earth Observation group, developing geospatial methods and AI-enabled decision-support tools, including agentic GeoAI, Earth/geospatial foundation models and environmental digital twins for water-related disaster-risk reduction."
+scope: core
+topics:
+  - geoai
+  - giscience
+  - earth-observation
+  - remote-sensing
+  - spatial-data-science
+  - climate
+  - machine-learning
+website: "https://aau.varbi.com/dk/what%3Aiframe/jobList"
+sources:
+  - label: "Official Aalborg University current vacancies list"
+    url: "https://aau.varbi.com/dk/what%3Aiframe/jobList"
+    kind: official
+  - label: "Pioneer Centre for AI jobs listing for the Aalborg postdoc"
+    url: "https://www.aicentre.dk/jobs"
+    kind: official
+last_verified: "2026-12-09"
+location:
+  mode: in_person
+  city: "Copenhagen"
+  country: "Denmark"
+  country_code: "DK"
+organizations:
+  - "Aalborg University"
+  - "Department of Sustainability and Planning"
+  - "Geoinformatics and Earth Observation group"
+deadlines:
+  - id: application
+    type: application
+    label: "Application"
+    datetime: "2027-01-07"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "Aalborg University's current vacancy list shows the postdoctoral researcher in Geoinformatics and Earth observation with a 7 January 2027 deadline. The appointment is expected from 1 March 2027 or soon thereafter."

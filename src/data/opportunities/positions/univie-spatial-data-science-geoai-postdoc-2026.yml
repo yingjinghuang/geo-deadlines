@@ -1,0 +1,41 @@
+title: "Postdoctoral University Assistant — Spatial Data Science and GeoAI"
+short_name: "University of Vienna Spatial Data Science + GeoAI Postdoc"
+type: position
+position_category: postdoc
+year: 2026
+description: "Three-year postdoctoral position in the University of Vienna Spatial Data Science and GeoCommunication group within the ADJUST climate-adaptation project, combining spatial data science, GeoAI, agentic generative AI, knowledge graphs, representation learning and stakeholder-facing urban heat adaptation research."
+scope: core
+topics:
+  - geoai
+  - giscience
+  - spatial-data-science
+  - knowledge-graphs
+  - urban
+  - climate
+  - machine-learning
+website: "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral/1463429733"
+sources:
+  - label: "Official University of Vienna vacancy 6546"
+    url: "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral/1463429733"
+    kind: official
+last_verified: "2026-12-09"
+location:
+  mode: in_person
+  city: "Vienna"
+  country: "Austria"
+  country_code: "AT"
+organizations:
+  - "University of Vienna"
+  - "Faculty of Earth Sciences, Geography and Astronomy"
+  - "Department of Geography and Regional Research"
+  - "Spatial Data Science and GeoCommunication"
+deadlines:
+  - id: application
+    type: application
+    label: "Application"
+    datetime: "2026-12-14"
+    precision: date
+    timezone: null
+    status: active
+    primary: true
+    note: "The official University of Vienna vacancy gives 14 December 2026 as the application deadline. Job ID 6546; the appointment is planned from 1 January 2027 through 31 December 2029."

@@ -1,0 +1,36 @@
+title: "AI-Driven Innovation and Cross-Disciplinary Applications in Remote Sensing Science"
+type: special_issue
+year: 2027
+description: "Journal of Remote Sensing special issue on AI-driven remote sensing science, including foundation models, cross-sensor data fusion, hyperspectral and SAR learning, federated and few-shot learning, mechanistic-model integration and AI-enabled environmental monitoring."
+scope: core
+topics:
+  - remote-sensing
+  - earth-observation
+  - geoai
+  - machine-learning
+  - spatial-data-science
+journal:
+  name: "Journal of Remote Sensing"
+  short_name: "JRS"
+  publisher: "Science Partner Journal"
+website: "https://spj.science.org/page/remotesensing/si/ai-innovation-applications-remote-sensing"
+sources:
+  - label: "Official Journal of Remote Sensing special issue call"
+    url: "https://spj.science.org/page/remotesensing/si/ai-innovation-applications-remote-sensing"
+    kind: publisher
+last_verified: "2026-12-09"
+guest_editors:
+  - name: "Kai Yan"
+  - name: "Dalei Hao"
+  - name: "Junhui Hou"
+  - name: "Zhengxia Zou"
+  - name: "Jun Li"
+deadlines:
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript"
+    datetime: "2027-04-30"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

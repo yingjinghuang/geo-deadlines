@@ -6,19 +6,21 @@ After the same-day full-catalog refresh, a new external discovery sweep searched
 
 Only records with a current official organizer, publisher, university, or lab source were added to the live catalog. Secondary job boards and aggregators were used for discovery only when useful; candidates without a stable original source were not added.
 
-## Added records — 15
+## Added records — 22
 
 ### Conferences — 2
 
 - **3D GeoInfo | SDSC 2027** — Rabat, 4–8 October 2027. The organizer currently lists both extended abstracts and full papers for **9 April 2027**, explicitly marked **TBC/provisional**.
 - **ICGDA 2027** — Paris, 5–7 April 2027. Paper submission **20 December 2026**.
 
-### Recruitment — 2
+### Recruitment — 4
 
 - **University of Florida — funded GeoAI and Earth System Science PhD opportunities** — two Fall 2027 doctoral positions; deadline **31 December 2026**.
 - **Arizona State University — Presidential Graduate Assistantships in GeoAI** — two Fall 2027 doctoral students; deadline **15 December 2026**.
+- **University of Vienna — Postdoctoral University Assistant in Spatial Data Science and GeoAI** — agentic GeoAI / spatial data science postdoc in the ADJUST project; deadline **14 December 2026**.
+- **Aalborg University — Postdoctoral researcher in Geoinformatics and Earth observation** — Agentic GeoAI, Earth observation and environmental digital twins; deadline **7 January 2027**.
 
-### Journal special issues — 11
+### Journal special issues — 16
 
 - **Remote Sensing — Vision–Language Multimodal Learning for Remote Sensing and GeoAI** — **15 January 2027**.
 - **Sensors — Smart Geospatial Analytics: Integrating AI and GIS for Advanced Urban Planning and Environmental Solutions** — **31 January 2027**.
@@ -31,6 +33,11 @@ Only records with a current official organizer, publisher, university, or lab so
 - **Information Geography — Technologies, Methods, and Applications of Geospatial Artificial Intelligence** — **31 July 2027**.
 - **International Journal of Applied Earth Observation and Geoinformation — Advancing Resource-Constrained Multi-Modal Foundation Models for Robust Earth Observation** — **31 July 2027**.
 - **Transactions in GIS — Geospatial Digital Twins for Watershed Water Security: Monitoring, Simulation and Early Warning** — **30 September 2027**.
+- **Remote Sensing — Multimodal GeoAI for Spatial Fusion: Multi-Source Geotagged Images, Video and Sound** — **31 December 2026**.
+- **Remote Sensing — Explainable and Trustworthy AI for Earth Observation Applications and Geospatial Science** — **31 December 2026**.
+- **Geomatics — GeoAI, Climate Data Harmonization, and Multi-Source Remote Sensing for Smart Agriculture** — **20 January 2027**.
+- **Journal of Remote Sensing — AI-Driven Innovation and Cross-Disciplinary Applications in Remote Sensing Science** — **30 April 2027**.
+- **Geomatics — Advanced Geospatial Intelligence for Sustainable Agriculture and Environmental Management** — **30 April 2027**.
 
 ## Existing record updated
 
@@ -48,12 +55,12 @@ Candidates with contradictory source dates or already-passed deadlines were also
 
 ## Catalog result
 
-The discovery expansion adds **15 records** to the 187-record post-refresh catalog:
+The discovery expansion adds **22 records** to the 187-record post-refresh catalog:
 
 - 45 conferences
 - 6 workshops
-- 83 journal special issues
-- 68 recruitment opportunities
-- **202 total records**
+- 88 journal special issues
+- 70 recruitment opportunities
+- **209 total records**
 
-All 15 new records use `last_verified: 2026-12-09`.
+All 22 new records use `last_verified: 2026-12-09`.
