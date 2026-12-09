@@ -6,8 +6,8 @@ This pass completes a source-by-source review or attempted recheck of the entire
 
 Final outcome:
 
-- **186 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
-- **4 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
+- **187 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
+- **3 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
 - **23 recruitment records** were removed after hard cutoffs / closure evidence made them no longer appropriate for the live recruitment catalog.
 - The resulting live catalog contains **190 records: 43 conferences, 6 workshops, 72 journal special issues and 69 recruitment opportunities**.
 - No verification timestamp was bulk-advanced without a source review.
@@ -34,6 +34,7 @@ Historical conference, workshop and journal calls remain when their dates are us
 - **International Journal of Digital Earth — Advancing GeoAI** — corrected the manuscript deadline from the erroneous **31 December 2026** to **31 August 2026**, based on current guest-editor announcements tied to the official Taylor & Francis collection.
 - **UCL SpaceTimeLab GeoAI PhD** — retained the passed **3 December 2026** supervisor-expression-of-interest milestone and added the current formal UCL route for an October 2027 start, closing **30 June 2027 at 17:00 UK time**.
 - **IAMO TransMoP postdoc** and **University of Twente GPR/utility-mapping EngD** — removed from the live recruitment catalog after rechecking their hard final deadlines (**15 November** and **27 November 2026**, respectively) and finding no official extension.
+- **ICCV 2027** — added official workshop proposal deadline **17 February 2027 AoE**, workshop notification **24 March**, demo submission **15 July**, and demo notification **15 August**. The main research-paper deadline remains officially **TBD**; workshop dates are **3–4 October** and demonstrations **5–7 October**, supporting the stored **3–7 October 2027** conference range.
 
 ## Recruitment removals — 23
 
@@ -63,12 +64,11 @@ Historical conference, workshop and journal calls remain when their dates are us
 
 These removals are live-catalog maintenance decisions, not deletion of the historical evidence: every removed YAML remains recoverable through Git history.
 
-## Retained unresolved records — 4
+## Retained unresolved records — 3
 
 These four records were rechecked on 9 December 2026 but still do not meet the repository's standard for advancing `last_verified`:
 
 - `dlr-geoai-multilingual-geoparsing-researcher-2026` — the current DLR jobs portal is live, but the original requisition detail could not be reproducibly retrieved and current secondary copies disagree about the closing date/current status. The previous official verification is therefore retained.
-- `iccv-2027` — the official ICCV 2027 site currently contradicts itself on the event range (**3–7 October** in the conference header versus **2–8 October** in the venue text), and the main research-paper submission deadline has not yet been published. Workshop and demo calls are available, but the core conference record remains unresolved.
 - `kth-geospatial-ai-earth-observation-postdoctoral-researcher-2026` — the ISPRS-hosted recruitment PDF remains accessible but gives no application deadline, and the role is not reproduced on the current KTH vacancies list. The evidence is insufficient to establish that the informal/email recruitment is still open.
 - `utah-state-remote-sensing-geoai-postdoctoral-fellows-2026` — the role was previously verified as review-from-16-November and open until filled, but the official USU iCIMS detail could not be retrieved in the 9 December recheck. Current mirrors reproduce the earlier employer text, but secondary copies are intentionally insufficient to advance `last_verified`.
 
@@ -102,7 +102,7 @@ These four records were rechecked on 9 December 2026 but still do not meet the r
 | [gisruk-2027](../src/data/opportunities/conferences/gisruk-2027.yml) | Verified / rechecked 2026-12-09 |
 | [gistam-2027](../src/data/opportunities/conferences/gistam-2027.yml) | Verified / rechecked 2026-12-09 |
 | [icc-2027](../src/data/opportunities/conferences/icc-2027.yml) | Verified + corrected 2026-12-09 |
-| [iccv-2027](../src/data/opportunities/conferences/iccv-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [iccv-2027](../src/data/opportunities/conferences/iccv-2027.yml) | Verified + workshop/demo deadlines added 2026-12-09 |
 | [iclr-2027](../src/data/opportunities/conferences/iclr-2027.yml) | Verified / rechecked 2026-12-09 |
 | [icml-2027](../src/data/opportunities/conferences/icml-2027.yml) | Verified / rechecked 2026-12-09 |
 | [igarss-2027](../src/data/opportunities/conferences/igarss-2027.yml) | Verified / rechecked 2026-12-09 |
