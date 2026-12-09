@@ -6,8 +6,8 @@ This pass completes a source-by-source review or attempted recheck of the entire
 
 Final outcome:
 
-- **172 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
-- **20 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
+- **173 retained records** were successfully rechecked against current official, publisher, employer, or other original/primary sources and carry `last_verified: 2026-12-09`.
+- **19 retained records** were actively revisited but could not be reproducibly re-verified or contained unresolved current-source conflicts; their prior `last_verified` values are intentionally retained.
 - **21 recruitment records** were removed after hard cutoffs / closure evidence made them no longer appropriate for the live recruitment catalog.
 - The resulting live catalog contains **192 records: 43 conferences, 6 workshops, 72 journal special issues and 71 recruitment opportunities**.
 - No verification timestamp was bulk-advanced without a source review.
@@ -30,6 +30,7 @@ Historical conference, workshop and journal calls remain when their dates are us
 - **EPB — Novel Approaches to the 15-minute City** — historical full-paper deadline corrected from **30 October to 31 July 2026**.
 - **Transactions in GIS** — the calls on geohazard technologies, disease outbreaks / healthcare allocation, and AI-based human behavior / urban environments now use the publisher's extended **31 March 2027** manuscript deadline.
 - **Cal Poly Pomona UAS Autonomy + GIS faculty** — replaced the obsolete hard-deadline interpretation with the current employer wording: **31 October 2026 first consideration**, while later applications may still be reviewed at the search committee's discretion.
+- **Geoinformatics Research Days 2027** — completed the official milestone set: session proposals open **2 November 2026**, deadline **27 November**, acceptance **4 December**; abstract submissions open **9 December**, deadline **8 February 2027**, acceptance **8 March**; registration opens **8 March**, presenter registration deadline **2 April**, registration closes **26 April**; conference remains **10–12 May 2027**.
 
 ## Recruitment removals — 21
 
@@ -57,7 +58,7 @@ Historical conference, workshop and journal calls remain when their dates are us
 
 These removals are live-catalog maintenance decisions, not deletion of the historical evidence: every removed YAML remains recoverable through Git history.
 
-## Retained unresolved records — 20
+## Retained unresolved records — 19
 
 The records below were explicitly revisited but did not meet the standard required to advance `last_verified`. Typical reasons include inaccessible primary pages, a current page that no longer reproduces the stored deadline, or conflicting official material.
 
@@ -65,7 +66,6 @@ The records below were explicitly revisited but did not meet the standard requir
 - `astad-2027`
 - `ceus-geoai-spatial-data-science-fire-research-2026`
 - `dlr-geoai-multilingual-geoparsing-researcher-2026`
-- `geoinformatics-research-days-2027`
 - `iamo-transmop-land-degradation-remote-sensing-postdoc-2026`
 - `iccv-2027`
 - `ijde-advancing-geoai-2026`
@@ -104,7 +104,7 @@ The records below were explicitly revisited but did not meet the standard requir
 | [foss4g-2027](../src/data/opportunities/conferences/foss4g-2027.yml) | Verified + corrected 2026-12-09 |
 | [geo-week-2027](../src/data/opportunities/conferences/geo-week-2027.yml) | Verified / rechecked 2026-12-09 |
 | [geoai-2027](../src/data/opportunities/conferences/geoai-2027.yml) | Verified / rechecked 2026-12-09 |
-| [geoinformatics-research-days-2027](../src/data/opportunities/conferences/geoinformatics-research-days-2027.yml) | Rechecked but unresolved; prior `last_verified` retained |
+| [geoinformatics-research-days-2027](../src/data/opportunities/conferences/geoinformatics-research-days-2027.yml) | Verified + milestone set completed 2026-12-09 |
 | [geomorphometry-2027](../src/data/opportunities/conferences/geomorphometry-2027.yml) | Verified + corrected 2026-12-09 |
 | [geoprocessing-2027](../src/data/opportunities/conferences/geoprocessing-2027.yml) | Verified / rechecked 2026-12-09 |
 | [gis-ostrava-2027](../src/data/opportunities/conferences/gis-ostrava-2027.yml) | Verified / rechecked 2026-12-09 |
