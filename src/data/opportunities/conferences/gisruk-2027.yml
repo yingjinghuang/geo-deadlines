@@ -19,7 +19,7 @@ sources:
   - label: Official GISRUK series link to the 2027 call
     url: https://gisruk.org/gisruk-2027/call-for-papers-2027/
     kind: official
-last_verified: "2026-11-17"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Nottingham"
@@ -36,7 +36,7 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "The official GISRUK association page directly confirms the 1 February 2027 deadline for all abstracts. The linked dedicated conference site returned 403 during this review; no exact submission hour or timezone was available."
+    note: "Rechecked 9 December 2026 against the current official GISRUK 2027 information: the research-abstract deadline remains 1 February 2027. No exact submission hour or timezone is published."
     precision: date
   - id: registration
     type: registration
