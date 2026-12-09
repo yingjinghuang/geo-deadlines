@@ -17,7 +17,7 @@ sources:
   - label: "Official KTH current vacancies index"
     url: "https://www.kth.se/lediga-jobb?l=en"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 location:
   mode: in_person
   city: "Stockholm"
@@ -35,4 +35,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "KTH's vacancy page and current vacancies index both give December 10, 2026 as the last application date."
+    note: "Official KTH vacancy rechecked 9 December 2026 gives 10 December 2026 as the last application date and states that complete applications must be received by midnight CET/CEST. Date-only precision is retained to avoid inventing a minute-level cutoff."
