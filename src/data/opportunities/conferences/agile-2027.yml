@@ -27,7 +27,7 @@ sources:
   - label: "Official AGILE–ISDE (YIF) 2027 student travel grants"
     url: "https://agile-gi.eu/conference-2027/student-travel-grants-2027"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-06-21"
   end: "2027-06-24"
@@ -56,7 +56,7 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "Official CFP important-dates image lists 10 January 2027. No precise time/timezone is shown."
+    note: "Rechecked 9 December 2026 against the official AGILE 2027 conference/CFP materials: the full-paper deadline remains 10 January 2027. No precise cutoff time or timezone is published."
   - id: short-paper-poster
     type: short_paper
     label: "Short Paper / Poster"
