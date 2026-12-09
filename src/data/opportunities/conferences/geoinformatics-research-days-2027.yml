@@ -20,7 +20,7 @@ sources:
   - label: "Official 2027 event details and timetable"
     url: "https://geoinformaticsdays.geoportti.fi/en/latest/"
     kind: official
-last_verified: "2026-11-27"
+last_verified: "2026-12-09"
 event:
   start: "2027-05-10"
   end: "2027-05-12"
@@ -34,14 +34,35 @@ organizations:
   - "University of Helsinki"
   - "Finnish University Network for Geoinformatics (FIUGINET)"
 deadlines:
+  - id: session-proposal-opens
+    type: other
+    label: "Session Proposal Opens"
+    datetime: "2026-11-02"
+    precision: date
+    timezone: null
+    status: active
   - id: session-proposal
     type: proposal
-    label: "Session / Workshop Proposal"
+    label: "Session Proposal"
     datetime: "2026-11-27"
     precision: date
     timezone: null
     status: active
-    note: "Session proposal portal opened on 2 November 2026; the organizer now links to the live form."
+    note: "Rechecked 9 December 2026: the official Important Dates page confirms the 27 November 2026 session-proposal deadline."
+  - id: session-notification
+    type: notification
+    label: "Session Proposal Acceptance"
+    datetime: "2026-12-04"
+    precision: date
+    timezone: null
+    status: active
+  - id: abstract-submission-opens
+    type: other
+    label: "Abstract Submission Opens"
+    datetime: "2026-12-09"
+    precision: date
+    timezone: null
+    status: active
   - id: abstract
     type: abstract
     label: "Presentation Abstract"
@@ -50,11 +71,32 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "300-word abstract; organizer says submission opens on 9 December 2026."
+    note: "Rechecked 9 December 2026: the official Important Dates page confirms the 8 February 2027 abstract-submission deadline."
   - id: abstract-notification
     type: notification
     label: "Abstract Acceptance"
     datetime: "2027-03-08"
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-opens
+    type: registration
+    label: "Registration Opens"
+    datetime: "2027-03-08"
+    precision: date
+    timezone: null
+    status: active
+  - id: presenter-registration
+    type: registration
+    label: "Presenter Registration Deadline"
+    datetime: "2027-04-02"
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-closes
+    type: registration
+    label: "Registration Closes"
+    datetime: "2027-04-26"
     precision: date
     timezone: null
     status: active
