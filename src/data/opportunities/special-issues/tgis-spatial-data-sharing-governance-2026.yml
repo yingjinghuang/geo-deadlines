@@ -32,3 +32,4 @@ deadlines:
     precision: date
     timezone: null
     status: active
+    note: "The former detail page now leads to the current Wiley index, which omits this historical call."

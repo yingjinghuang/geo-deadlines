@@ -16,7 +16,7 @@ sources:
   - label: "Official ICGDA 2027 website and important dates"
     url: "https://www.icgda.org/"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-04-05"
   end: "2027-04-07"

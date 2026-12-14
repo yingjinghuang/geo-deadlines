@@ -1,0 +1,43 @@
+title: Postdoctoral Fellow II in Remote Sensing and GeoAI
+type: position
+position_category: postdoc
+year: 2026
+description: One or two Utah State University fellowships applying GIScience, remote sensing and GeoAI to natural resources
+  and the environment.
+scope: core
+topics:
+- geoai
+- remote-sensing
+- giscience
+website: https://careers-usu.icims.com/jobs/10853/job
+sources:
+- label: Utah State University vacancy 2026-10853
+  url: https://careers-usu.icims.com/jobs/10853/job
+  kind: official
+last_verified: '2026-12-14'
+location:
+  mode: in_person
+  city: Logan
+  country: United States
+  country_code: US
+organizations:
+- Utah State University
+- Department of Environment and Society
+deadlines:
+- id: first-review
+  type: application
+  label: Review Begins
+  datetime: '2026-11-16'
+  precision: date
+  timezone: null
+  status: active
+  primary: true
+  note: Utah State began reviewing applications on 16 November 2026.
+- id: rolling-application
+  type: application
+  label: Rolling Application
+  datetime: TBD
+  timezone: null
+  status: active
+  note: The university states that applications are reviewed on an ongoing basis until the positions are filled.
+  rolling: true

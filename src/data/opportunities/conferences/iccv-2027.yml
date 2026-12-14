@@ -31,7 +31,7 @@ sources:
   - label: "Official ICCV 2027 demonstrations call"
     url: "https://iccv.thecvf.com/Conferences/2027/CallForDemos"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-10-03"
   end: "2027-10-07"

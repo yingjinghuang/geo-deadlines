@@ -20,7 +20,7 @@ sources:
   - label: Official IEEE GRSS current JSTARS special issue index
     url: https://www.grss-ieee.org/publications/call-for-papers/jstars-special-issues/
     kind: publisher
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 guest_editors:
   - name: Zhihui Yuan
   - name: Shanshan Mu
@@ -36,3 +36,10 @@ deadlines:
     primary: true
     note: Eligibility is restricted to authors of papers presented at AP-GARSS 2026. The journal manuscript must expand the conference paper, and the cover letter must identify its conference
       paper number. Without that identifier it is treated as a regular journal submission. No closing hour or timezone is stated.
+  - id: submission-opening
+    type: other
+    label: Submission System Opens
+    datetime: '2026-10-20'
+    precision: date
+    timezone: null
+    status: active

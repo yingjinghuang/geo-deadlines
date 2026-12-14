@@ -15,10 +15,13 @@ topics:
   - geovisualization
 website: "https://georabat2027.com/"
 sources:
+  - label: Official conference timetable data
+    url: https://georabat2027.com/assets/data/site.js?v=1.4
+    kind: official
   - label: "Official 3D GeoInfo | SDSC 2027 website and key deadlines"
     url: "https://georabat2027.com/"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-10-04"
   end: "2027-10-08"

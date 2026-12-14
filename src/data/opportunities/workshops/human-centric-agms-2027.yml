@@ -21,7 +21,7 @@ sources:
   - label: "AAAI accepted workshop program, including AgMS AoE cutoff"
     url: "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/"
     kind: "official"
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 location:
   mode: "in_person"
   city: "Montréal"

@@ -10,10 +10,13 @@ journal:
   publisher: "Taylor & Francis"
 website: "https://callforpapers.taylorandfrancis.com/special_issues/critical-challenges-in-geoai/"
 sources:
+  - label: Original call by guest editor Wenwen Li
+    url: https://www.linkedin.com/posts/wenwenli_call-for-papers-ijgis-special-issue-activity-7482813543881322497-kZ6x
+    kind: official
   - label: "Official Taylor & Francis call for papers"
     url: "https://callforpapers.taylorandfrancis.com/special_issues/critical-challenges-in-geoai/"
     kind: publisher
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 guest_editors:
   - name: "Wenwen Li"
   - name: "Michael F. Goodchild"
@@ -36,3 +39,10 @@ deadlines:
     timezone: null
     status: active
     note: "Rechecked 9 December 2026: the official IJGIS call was listed through its 1 December 2026 invited-manuscript deadline and is no longer present in the current open-call list after that date. Full papers were invitation-stage submissions following the 1 August abstract step."
+  - id: invitation
+    type: notification
+    label: Invitation to Submit Full Paper
+    datetime: '2026-09-01'
+    precision: date
+    timezone: null
+    status: active

@@ -32,3 +32,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
+    note: "The publisher deadline could not be reconfirmed on 14 December 2026."

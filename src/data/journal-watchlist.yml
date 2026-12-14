@@ -7,9 +7,9 @@
 
 # last_reviewed records a completed sweep attempt, including documented access
 # failures; it does not certify that every publisher page was accessible.
-last_reviewed: "2026-11-17"
-review_report: "docs/verification-audit-journals-2026-11-17.md"
-discovery_report: "docs/discovery-journals-2026-11-17.md"
+last_reviewed: "2026-12-14"
+review_report: "docs/verification-refresh-2026-12-14.md"
+discovery_report: "docs/global-discovery-2026-12-14.md"
 seed_source:
   name: "Awesome Autonomous GeoAI"
   url: "https://github.com/AutoGeoAI4Sci/awesome-autonomous-geoai#journals"

@@ -17,7 +17,7 @@ sources:
 - label: Current official ESSIC employment index
   url: https://essic.umd.edu/about/employment/
   kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 location:
   mode: in_person
   city: College Park

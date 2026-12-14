@@ -19,7 +19,7 @@ sources:
   - label: "Xiao Li recruiting announcement for Fall 2027"
     url: "https://www.linkedin.com/posts/xiao-li-83aa23a4_phdmphilvisiting-student-recruitment-activity-7490675757250342912-hHOD"
     kind: announcement
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 location:
   mode: in_person
   city: "Hong Kong"
@@ -39,3 +39,10 @@ deadlines:
     status: active
     primary: true
     note: "The official lab page states that the application period for September 2027 entry runs from September 1, 2026 through May 31, 2027. Prospective PhD applicants are also asked to email the PI with a CV, one-page research plan, and writing sample."
+  - id: application-opens
+    type: other
+    label: Applications Open
+    datetime: '2026-09-01'
+    precision: date
+    timezone: null
+    status: active

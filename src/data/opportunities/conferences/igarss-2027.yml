@@ -25,7 +25,7 @@ sources:
   - label: "Official IGARSS 2027 Community Contributed Theme call"
     url: "https://2027.ieeeigarss.org/cct_proposal.php"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-07-11"
   end: "2027-07-16"
@@ -112,6 +112,55 @@ deadlines:
     type: camera_ready
     label: "Accepted Manuscript Submission"
     datetime: "2027-04-30"
+    precision: date
+    timezone: null
+    status: active
+  - id: theme-open
+    type: other
+    label: Community Theme Proposals Open
+    datetime: '2026-09-15'
+    precision: date
+    timezone: null
+    status: active
+  - id: tutorial-open
+    type: other
+    label: Tutorial Proposals Open
+    datetime: '2026-09-29'
+    precision: date
+    timezone: null
+    status: active
+  - id: theme-results
+    type: notification
+    label: Community Theme Decisions
+    datetime: '2026-11-03'
+    precision: date
+    timezone: null
+    status: active
+  - id: tutorial-results
+    type: notification
+    label: Tutorial Decisions
+    datetime: '2026-12-03'
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-open
+    type: other
+    label: Registration Opens
+    datetime: '2027-03-29'
+    precision: date
+    timezone: null
+    status: active
+  - id: tutorial-registration
+    type: registration
+    label: Tutorial Registration
+    datetime: '2027-04-30'
+    precision: date
+    timezone: null
+    status: active
+  - id: paper-registration
+    type: registration
+    label: Accepted Paper Registration
+    datetime: '2027-04-30'
     precision: date
     timezone: null
     status: active

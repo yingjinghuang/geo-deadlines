@@ -12,6 +12,9 @@ topics:
   - geovisualization
 website: "https://agile-gi.eu/conference-2027"
 sources:
+  - label: Official registration and fees
+    url: https://agile-gi.eu/conference-2027/fees-2027
+    kind: official
   - label: "Official AGILE–ISDE (YIF) 2027 conference page"
     url: "https://agile-gi.eu/conference-2027"
     kind: official
@@ -27,7 +30,7 @@ sources:
   - label: "Official AGILE–ISDE (YIF) 2027 student travel grants"
     url: "https://agile-gi.eu/conference-2027/student-travel-grants-2027"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-06-21"
   end: "2027-06-24"
@@ -81,7 +84,7 @@ deadlines:
     status: active
   - id: camera-ready
     type: camera_ready
-    label: "Camera-ready (Papers / Posters)"
+    label: "Camera-ready Full Paper"
     datetime: "2027-04-10"
     precision: date
     timezone: null
@@ -126,7 +129,21 @@ deadlines:
   - id: regular-registration
     type: registration
     label: Regular Registration
-    datetime: "2027-06-08"
+    datetime: "2027-06-08T23:59:00+02:00"
+    precision: datetime
+    timezone: "Europe/Stockholm"
+    status: active
+  - id: grant-notification
+    type: notification
+    label: Student Travel Grant Notification
+    datetime: '2027-04-06'
+    precision: date
+    timezone: null
+    status: active
+  - id: camera-ready-short-poster
+    type: camera_ready
+    label: Camera-ready Short Paper / Poster
+    datetime: '2027-04-10'
     precision: date
     timezone: null
     status: active

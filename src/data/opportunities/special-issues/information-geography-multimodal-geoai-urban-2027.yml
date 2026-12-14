@@ -15,8 +15,11 @@ journal:
   name: "Information Geography"
   short_name: "Information Geography"
   publisher: "Elsevier"
-website: "https://www.sciencedirect.com/browse/calls-for-papers"
+website: "https://www.sciencedirect.com/special-issue/334955/advancing-geoai-with-multimodal-geodata-for-sustainable-urban-environments"
 sources:
+  - label: Dedicated publisher call
+    url: "https://www.sciencedirect.com/special-issue/334955/advancing-geoai-with-multimodal-geodata-for-sustainable-urban-environments"
+    kind: publisher
   - label: "Official ScienceDirect call-for-papers index"
     url: "https://www.sciencedirect.com/browse/calls-for-papers"
     kind: publisher
@@ -34,3 +37,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
+    note: "The publisher deadline could not be reconfirmed on 14 December 2026."

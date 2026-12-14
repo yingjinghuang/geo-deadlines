@@ -14,6 +14,15 @@ topics:
 website: "https://sigspatial2026.sigspatial.org/"
 submission_url: "https://easychair.org/conferences/?conf=acmsigspatial2026"
 sources:
+  - label: Official demo track call
+    url: https://sigspatial2026.sigspatial.org/demo-submission.html
+    kind: official
+  - label: Official industrial track call
+    url: https://sigspatial2026.sigspatial.org/industrial-submission.html
+    kind: official
+  - label: Official vision track call
+    url: https://sigspatial2026.sigspatial.org/vision-submission.html
+    kind: official
   - label: "Official research-track call"
     url: "https://sigspatial2026.sigspatial.org/research-submission.html"
     kind: official
@@ -29,7 +38,7 @@ sources:
   - label: "Official GIS Cup page"
     url: "https://sigspatial2026.sigspatial.org/giscup.html"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2026-11-03"
   end: "2026-11-06"
@@ -110,3 +119,52 @@ deadlines:
     timezone: "America/Los_Angeles"
     status: active
     note: "Official conference homepage announces an extension to September 1, 2026, 11:59 PM Pacific Time."
+  - id: vision-abstract
+    type: abstract
+    label: Vision Abstract
+    datetime: '2026-06-05T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: vision-decision
+    type: notification
+    label: Vision Decision
+    datetime: '2026-08-05T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: short-poster-abstract
+    type: abstract
+    label: Short Poster Abstract
+    datetime: '2026-06-16T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: short-poster-decision
+    type: notification
+    label: Short Poster Decision
+    datetime: '2026-08-10T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: industrial-abstract
+    type: abstract
+    label: Industrial Abstract
+    datetime: '2026-06-12T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: industrial-decision
+    type: notification
+    label: Industrial Decision
+    datetime: '2026-08-07T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active
+  - id: demo-decision
+    type: notification
+    label: Demo Decision
+    datetime: '2026-08-07T23:59:00-07:00'
+    precision: datetime
+    timezone: America/Los_Angeles
+    status: active

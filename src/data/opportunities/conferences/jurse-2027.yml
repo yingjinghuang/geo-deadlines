@@ -19,7 +19,7 @@ sources:
   - label: "JURSE conference series and 2027 announcement"
     url: "https://jurse.org/"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-06-30"
   end: "2027-07-02"
@@ -44,14 +44,14 @@ deadlines:
   - id: notification
     type: notification
     label: "Acceptance Notification"
-    datetime: "2027-02-02"
+    datetime: "2027-03-02"
     precision: date
     timezone: null
     status: active
   - id: camera-ready
     type: camera_ready
     label: "Final Accepted Paper"
-    datetime: "2027-03-22"
+    datetime: "2027-03-16"
     precision: date
     timezone: null
     status: active
@@ -59,6 +59,27 @@ deadlines:
     type: registration
     label: "Accepted Paper Registration"
     datetime: "2027-03-22"
+    precision: date
+    timezone: null
+    status: active
+  - id: special-session
+    type: proposal
+    label: Special Session Proposal
+    datetime: '2026-06-02'
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-opens
+    type: other
+    label: Registration Opens
+    datetime: '2027-03-16'
+    precision: date
+    timezone: null
+    status: active
+  - id: early-registration
+    type: registration
+    label: Early-bird Registration
+    datetime: '2027-05-06'
     precision: date
     timezone: null
     status: active

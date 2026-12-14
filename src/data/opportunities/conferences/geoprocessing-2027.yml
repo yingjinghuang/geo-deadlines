@@ -18,7 +18,7 @@ sources:
   - label: "Official IARIA 2027 detailed call for papers"
     url: "https://www.iaria.org/conferences2027/CfPGEOProcessing27.html"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-04-18"
   end: "2027-04-22"
@@ -33,12 +33,12 @@ deadlines:
   - id: submission
     type: full_paper
     label: "Paper Submission"
-    datetime: "2026-12-28"
+    datetime: "2027-01-26"
     precision: date
     timezone: null
     status: active
     primary: true
-    note: "Official regular-track deadline; the organizer says special tracks may have different dates."
+    note: "The organizer now lists 26 January 2027 for regular submissions. Special tracks may have separate dates."
   - id: notification
     type: notification
     label: "Acceptance Notification"

@@ -22,7 +22,7 @@ sources:
   - label: "Official FOSS4G 2027 Travel Grant Programme"
     url: "https://2027.foss4g.org/attend/travel-grant-program/"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 event:
   start: "2027-08-23"
   end: "2027-08-29"
@@ -57,3 +57,10 @@ deadlines:
     timezone: null
     status: active
     note: "The official Travel Grant Programme opened on 2 December 2026 and closes on 31 January 2027."
+  - id: grant-opening
+    type: other
+    label: Travel Grant Applications Open
+    datetime: '2026-12-02'
+    precision: date
+    timezone: null
+    status: active

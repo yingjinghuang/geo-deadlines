@@ -12,8 +12,11 @@ journal:
   name: "International Journal of Applied Earth Observation and Geoinformation"
   short_name: "IJAEOG"
   publisher: "Elsevier"
-website: "https://www.sciencedirect.com/browse/calls-for-papers"
+website: "https://www.sciencedirect.com/special-issue/335819/advancing-resource-constrained-multi-modal-foundation-models-for-robust-earth-observation"
 sources:
+  - label: Dedicated publisher call
+    url: "https://www.sciencedirect.com/special-issue/335819/advancing-resource-constrained-multi-modal-foundation-models-for-robust-earth-observation"
+    kind: publisher
   - label: "Official ScienceDirect call-for-papers index"
     url: "https://www.sciencedirect.com/browse/calls-for-papers"
     kind: publisher
@@ -33,3 +36,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
+    note: "The publisher deadline could not be reconfirmed on 14 December 2026."

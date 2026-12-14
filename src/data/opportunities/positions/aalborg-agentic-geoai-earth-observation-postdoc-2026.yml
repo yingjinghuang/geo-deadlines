@@ -13,15 +13,18 @@ topics:
   - spatial-data-science
   - climate
   - machine-learning
-website: "https://aau.varbi.com/dk/what%3Aiframe/jobList"
+website: "https://www.vacancies.aau.dk/scientific-positions/show-vacancy/vacancyId/997841"
 sources:
+  - label: Official university vacancy (reference 2026/1380)
+    url: https://www.vacancies.aau.dk/scientific-positions/show-vacancy/vacancyId/997841
+    kind: official
   - label: "Official Aalborg University current vacancies list"
     url: "https://aau.varbi.com/dk/what%3Aiframe/jobList"
     kind: official
   - label: "Pioneer Centre for AI jobs listing for the Aalborg postdoc"
     url: "https://www.aicentre.dk/jobs"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 location:
   mode: in_person
   city: "Copenhagen"

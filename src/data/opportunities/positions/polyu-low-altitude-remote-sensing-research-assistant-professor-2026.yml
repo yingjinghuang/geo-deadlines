@@ -17,7 +17,7 @@ sources:
   - label: "Official Hong Kong Polytechnic University posting 260821015"
     url: "https://jobs.polyu.edu.hk/job_detail.php?job=260821015"
     kind: official
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 location:
   mode: in_person
   city: "Hong Kong"
@@ -36,3 +36,10 @@ deadlines:
     primary: true
     rolling: true
     note: "The official posting states that consideration commenced on September 1, 2026 and continues until the position is filled; no final closing date is given."
+  - id: review-start
+    type: application
+    label: Review Begins
+    datetime: '2026-09-01'
+    precision: date
+    timezone: null
+    status: active

@@ -20,7 +20,7 @@ sources:
   - label: Official IEEE GRSS current JSTARS special issue index
     url: https://www.grss-ieee.org/publications/call-for-papers/jstars-special-issues/
     kind: publisher
-last_verified: "2026-12-09"
+last_verified: "2026-12-14"
 guest_editors:
   - name: John Kerekes
   - name: Jenny Du
@@ -37,3 +37,10 @@ deadlines:
     primary: true
     note: Eligibility is restricted to authors of papers presented at IGARSS 2026. Submit a substantially expanded journal manuscript and give the conference paper number in the cover
       letter; otherwise IEEE treats it as a regular submission. This is a journal cutoff, not the conference submission deadline. No closing hour or timezone is stated.
+  - id: submission-opening
+    type: other
+    label: Submission System Opens
+    datetime: '2026-09-15'
+    precision: date
+    timezone: null
+    status: active
