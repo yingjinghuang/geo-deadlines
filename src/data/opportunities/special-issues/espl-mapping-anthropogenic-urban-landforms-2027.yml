@@ -1,0 +1,31 @@
+title: Identification, quantitative assessment, and mapping of anthropogenic landforms in urban areas
+type: special_issue
+year: 2027
+description: Urban geomorphology, landform mapping, UAV photogrammetry and multi-temporal geospatial analysis.
+scope: core
+topics:
+- remote-sensing
+- urban
+- spatial-data-science
+journal:
+  name: Earth Surface Processes and Landforms
+  publisher: Wiley
+website: https://onlinelibrary.wiley.com/page/journal/10969837/homepage/call-for-papers/si-2026-000353
+sources:
+- label: Publisher call for papers
+  url: https://onlinelibrary.wiley.com/page/journal/10969837/homepage/call-for-papers/si-2026-000353
+  kind: publisher
+last_verified: '2026-12-21'
+guest_editors:
+- name: Francesco Faccini
+- name: Alessia Pica
+- name: Luca Lämmle
+deadlines:
+- id: manuscript
+  type: special_issue_manuscript
+  label: Manuscript
+  datetime: '2027-05-31'
+  precision: date
+  timezone: null
+  status: active
+  primary: true

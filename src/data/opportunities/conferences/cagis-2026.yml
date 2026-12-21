@@ -68,3 +68,31 @@ deadlines:
     precision: date
     timezone: null
     status: active
+  - id: workshop
+    type: proposal
+    label: Workshop Proposal
+    datetime: '2026-04-15'
+    precision: date
+    timezone: null
+    status: active
+  - id: student-paper
+    type: paper
+    label: Student Paper Competition
+    datetime: '2026-04-15'
+    precision: date
+    timezone: null
+    status: active
+  - id: early-registration
+    type: registration
+    label: Early-bird Registration Ends
+    datetime: '2026-06-15'
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-opening
+    type: other
+    label: Early-bird Registration Opens
+    datetime: '2026-03-01'
+    precision: date
+    timezone: null
+    status: active

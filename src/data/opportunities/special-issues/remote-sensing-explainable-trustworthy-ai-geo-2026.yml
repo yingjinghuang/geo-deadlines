@@ -1,6 +1,6 @@
 title: "Explainable and Trustworthy AI for Earth Observation Applications and Geospatial Science"
 type: special_issue
-year: 2026
+year: 2027
 description: "Remote Sensing special issue on explainable and trustworthy AI for Earth observation and geospatial science, including GeoXAI, physics-informed AI, spatiotemporal explainability, uncertainty, causal inference and interpretable remote-sensing models."
 scope: core
 topics:
@@ -18,7 +18,7 @@ sources:
   - label: "Official publisher special issue call"
     url: "https://www.mdpi.com/journal/remotesensing/special_issues/k75ou48ph8"
     kind: publisher
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 guest_editors:
   - name: "Taskin Kavzoglu"
   - name: "Ismail Colkesen"
@@ -26,7 +26,7 @@ deadlines:
   - id: manuscript
     type: special_issue_manuscript
     label: "Manuscript"
-    datetime: "2026-12-31"
+    datetime: "2027-06-30"
     precision: date
     timezone: null
     status: active

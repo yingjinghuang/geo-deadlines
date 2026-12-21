@@ -16,12 +16,12 @@ topics:
 website: "https://georabat2027.com/"
 sources:
   - label: Official conference timetable data
-    url: https://georabat2027.com/assets/data/site.js?v=1.4
+    url: https://georabat2027.com/assets/data/site.js?v=2.81
     kind: official
   - label: "Official 3D GeoInfo | SDSC 2027 website and key deadlines"
     url: "https://georabat2027.com/"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-10-04"
   end: "2027-10-08"
@@ -39,49 +39,43 @@ deadlines:
   - id: extended-abstract
     type: abstract
     label: "Extended Abstract"
-    datetime: "2027-04-09"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
     primary: true
-    note: "The organizer currently lists 9 April 2027 as a provisional (TBC) deadline. Recheck before submission."
+    note: "Organizer timetable gives April 2027, provisional. The exact day is TBD."
   - id: full-paper
     type: full_paper
     label: "Full Paper (ISPRS Annals)"
-    datetime: "2027-04-09"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
-    note: "The organizer currently lists 9 April 2027 as a provisional (TBC) deadline. Recheck before submission."
+    note: "Organizer timetable gives April 2027, provisional. The exact day is TBD."
   - id: notification
     type: notification
     label: "Acceptance Notification"
-    datetime: "2027-06-18"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
-    note: "Provisional (TBC) organizer date."
+    note: "Organizer timetable gives June 2027, provisional. The exact day is TBD."
   - id: camera-ready
     type: camera_ready
     label: "Camera-ready Paper"
-    datetime: "2027-07-23"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
-    note: "Provisional (TBC) organizer date."
+    note: "Organizer timetable gives July 2027, provisional. The exact day is TBD."
   - id: early-registration
     type: registration
     label: "Early-bird Registration"
-    datetime: "2027-07-20"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
-    note: "Provisional (TBC) organizer date."
+    note: "Organizer timetable gives July 2027, provisional. The exact day is TBD."
   - id: author-registration
     type: registration
     label: "Author Registration"
-    datetime: "2027-09-06"
-    precision: date
+    datetime: TBD
     timezone: null
     status: active
-    note: "Provisional (TBC) organizer date."
+    note: "Organizer timetable gives September 2027, provisional. The exact day is TBD."

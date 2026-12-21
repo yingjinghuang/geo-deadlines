@@ -23,7 +23,7 @@ sources:
   - label: "Official program poster (conference 13–17 September; field trip 18 September)"
     url: "https://silvilaser.com/wp-content/uploads/2026/11/SilviLaserProgramPoster-scaled.jpg"
     kind: "official"
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-09-13"
   end: "2027-09-17"
@@ -52,3 +52,10 @@ deadlines:
     status: "active"
     primary: true
     note: "Official abstract submission schedule. No exact hour or timezone is published."
+  - id: abstract-decision
+    type: notification
+    label: Abstract Decision (by)
+    datetime: '2027-03-20'
+    precision: date
+    timezone: null
+    status: active

@@ -3,7 +3,7 @@ short_name: "SSTD 2027"
 type: conference
 series: "International Symposium on Spatial and Temporal Data"
 year: 2027
-description: "Established ACM-published research symposium covering spatial and temporal databases, geospatial computing, spatiotemporal analytics, data management and AI. Two paper submission rounds have been announced; the exact August 2027 meeting dates remain TBD."
+description: "Established ACM-published research symposium covering spatial and temporal databases, geospatial computing, spatiotemporal analytics, data management and AI. Two paper submission rounds have been announced; the meeting takes place on 9–11 August 2027."
 scope: core
 topics:
   - spatial-databases
@@ -13,10 +13,13 @@ topics:
   - geoai
 website: "https://sstdconf27.github.io/"
 sources:
-  - label: "Official SSTD 2027 homepage and CFP timetable (updated 24 October 2026)"
+  - label: "Official SSTD 2027 homepage and CFP timetable"
     url: "https://sstdconf27.github.io/"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
+event:
+  start: '2027-08-09'
+  end: '2027-08-11'
 location:
   mode: in_person
   city: "Raleigh"
@@ -51,3 +54,31 @@ deadlines:
     datetime: "2027-04-11T23:59:00-12:00"
     timezone: "AoE"
     status: active
+  - id: r1-decision
+    type: notification
+    label: Round 1 Decision
+    datetime: TBD
+    timezone: null
+    status: active
+    note: January 2027. The exact day is TBD.
+  - id: r2-decision
+    type: notification
+    label: Round 2 Decision
+    datetime: TBD
+    timezone: null
+    status: active
+    note: June 2027. The exact day is TBD.
+  - id: thesis-workshop
+    type: workshop_paper
+    label: Thesis and Dissertation Workshop Track
+    datetime: TBD
+    timezone: null
+    status: active
+    note: June 2027. The exact day is TBD.
+  - id: camera-ready
+    type: camera_ready
+    label: Camera-ready
+    datetime: TBD
+    timezone: null
+    status: active
+    note: July 2027. The exact day is TBD.

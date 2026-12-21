@@ -18,7 +18,7 @@ sources:
   - label: "Official University of Hawai'i recruitment posting 0084868 (governmentjobs)"
     url: "https://www.governmentjobs.com/jobs/5492953-0/assistant-professor-spatial-statistics-and-geoai-0084868"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 location:
   mode: in_person
   city: "Honolulu"
@@ -45,3 +45,10 @@ deadlines:
     status: active
     rolling: true
     note: "Official employer posting explicitly states applications remain open until filled. The earlier listed date is for priority review, not final closure."
+  - id: review-start
+    type: other
+    label: Application Review Begins
+    datetime: '2026-11-16'
+    precision: date
+    timezone: null
+    status: active

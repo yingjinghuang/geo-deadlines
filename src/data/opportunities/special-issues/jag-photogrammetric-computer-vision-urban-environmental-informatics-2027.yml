@@ -1,0 +1,37 @@
+title: Geospatial Intelligence and Photogrammetric Computer Vision for Urban and Environmental Informatics
+type: special_issue
+year: 2027
+description: Photogrammetric computer vision and geospatial intelligence for analysing cities and environments.
+scope: core
+topics:
+- remote-sensing
+- geoai
+- urban
+journal:
+  name: International Journal of Applied Earth Observation and Geoinformation
+  short_name: JAG
+  publisher: Elsevier
+website: https://www.sciencedirect.com/special-issue/339174/geospatial-intelligence-and-photogrammetric-computer-vision-for-urban-and-environmental-informatics
+sources:
+- label: Publisher call for papers
+  url: https://www.sciencedirect.com/special-issue/339174/geospatial-intelligence-and-photogrammetric-computer-vision-for-urban-and-environmental-informatics
+  kind: publisher
+- label: Publisher index with call title, journal, editors and deadline
+  url: https://www.sciencedirect.com/browse/calls-for-papers?subject=tourism
+  kind: publisher
+last_verified: '2026-12-21'
+guest_editors:
+- name: Wei Yao
+- name: Marco Heurich
+- name: Yong Pang
+- name: Kourosh Khoshelham
+- name: Zeynep Akbulut
+deadlines:
+- id: manuscript
+  type: special_issue_manuscript
+  label: Manuscript
+  datetime: '2027-12-31'
+  precision: date
+  timezone: null
+  status: active
+  primary: true

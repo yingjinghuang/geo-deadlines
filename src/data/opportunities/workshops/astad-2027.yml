@@ -21,7 +21,7 @@ sources:
   - label: "AAAI workshop timetable and AoE policy"
     url: "https://aaai.org/conference/aaai/aaai-27/workshops-call/"
     kind: "official"
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 location:
   mode: "in_person"
   city: "Montréal"

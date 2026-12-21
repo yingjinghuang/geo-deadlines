@@ -22,7 +22,7 @@ sources:
   - label: "Official Geo Week 2027 venue page"
     url: "https://www.geo-week.com/travel/"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-02-23"
   end: "2027-02-25"
@@ -43,3 +43,24 @@ deadlines:
     timezone: null
     status: active
     note: "The organizer explicitly confirms a student-only window 5 October–6 November 2026 for student-authored and student-presented academic presentations/posters. This is not a general professional speaker CFP (that closed 17 July 2026). No exact cutoff hour or timezone is published."
+  - id: speakers-opening
+    type: other
+    label: General Call for Speakers Opens
+    datetime: '2026-05-26'
+    precision: date
+    timezone: null
+    status: active
+  - id: speakers
+    type: proposal
+    label: General Call for Speakers
+    datetime: '2026-07-17'
+    precision: date
+    timezone: null
+    status: active
+  - id: student-opening
+    type: other
+    label: Student-only Academic Hub Submissions Open
+    datetime: '2026-10-05'
+    precision: date
+    timezone: null
+    status: active

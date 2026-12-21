@@ -23,7 +23,7 @@ sources:
   - label: Official CUPUM 2027 event dates
     url: https://cupum2027.com.au/
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-07-05"
   end: "2027-07-09"
@@ -77,3 +77,31 @@ deadlines:
     timezone: null
     status: active
     note: "The current Call for Papers says successful authors are eligible for early-bird registration until 20 April 2027. Generic early-bird dates displayed elsewhere on the organizer site are inconsistent, so this milestone is intentionally scoped to accepted authors."
+  - id: book-abstract
+    type: abstract
+    label: Book Chapter Extended Abstract
+    datetime: '2026-09-04'
+    precision: date
+    timezone: null
+    status: active
+  - id: book-abstract-feedback
+    type: notification
+    label: Book Chapter Abstract Feedback
+    datetime: '2026-09-18'
+    precision: date
+    timezone: null
+    status: active
+  - id: selected-chapter-draft
+    type: manuscript
+    label: Selected Book Chapter Draft
+    datetime: '2026-10-30'
+    precision: date
+    timezone: null
+    status: active
+  - id: chapter-feedback
+    type: notification
+    label: Book Chapter Feedback
+    datetime: '2026-12-18'
+    precision: date
+    timezone: null
+    status: active

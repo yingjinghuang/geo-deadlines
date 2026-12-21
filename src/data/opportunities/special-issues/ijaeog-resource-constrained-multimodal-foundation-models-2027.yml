@@ -20,7 +20,10 @@ sources:
   - label: "Official ScienceDirect call-for-papers index"
     url: "https://www.sciencedirect.com/browse/calls-for-papers"
     kind: publisher
-last_verified: "2026-12-09"
+  - label: Publisher CFP index listing the exact title and manuscript deadline
+    url: https://www.sciencedirect.com/browse/calls-for-papers?subject=tourism
+    kind: publisher
+last_verified: "2026-12-21"
 guest_editors:
   - name: "Hongjie He"
   - name: "Jiaxin Li"

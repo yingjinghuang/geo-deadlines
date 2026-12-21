@@ -19,7 +19,7 @@ sources:
   - label: "Official SRON current vacancies index"
     url: "https://werkenbijsron.nl/en/our-vacancies/"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 location:
   mode: in_person
   city: "Leiden"

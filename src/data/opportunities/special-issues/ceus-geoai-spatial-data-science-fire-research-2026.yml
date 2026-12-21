@@ -21,7 +21,7 @@ sources:
 - label: Official Elsevier ScienceDirect special-issue collection
   url: https://www.sciencedirect.com/special-issue/333461/geoai-and-spatial-data-science-for-fire-research
   kind: publisher
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 guest_editors:
 - name: Huanfa Chen
 - name: Yingjie Hu

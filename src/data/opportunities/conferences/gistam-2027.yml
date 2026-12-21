@@ -23,7 +23,7 @@ sources:
   - label: "Official GISTAM 2027 venue information"
     url: "https://gistam.scitevents.org/ReachingTheVenue.aspx"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-04-20"
   end: "2027-04-22"
@@ -44,14 +44,14 @@ deadlines:
     note: Official CFP and Important Dates page rechecked 17 November 2026 announce an extension to 1 December 2026, replacing the previously tracked 17 November deadline. All submission dates use AoE.
   - id: satellite-proposals
     type: proposal
-    label: "Workshop / Special Session / Tutorial / Demo / Panel Proposal"
+    label: "Workshop Proposal"
     datetime: "2026-11-27T23:59:00-12:00"
     timezone: "AoE"
     status: active
   - id: regular-paper-stage-2
     type: full_paper
     label: "Regular / Position Paper — Stage 2"
-    datetime: "2026-12-21T23:59:00-12:00"
+    datetime: "2027-01-04T23:59:00-12:00"
     timezone: "AoE"
     status: active
   - id: abstract
@@ -101,4 +101,32 @@ deadlines:
     datetime: "2027-03-10"
     precision: date
     timezone: null
+    status: active
+  - id: special-session-proposal
+    type: proposal
+    label: Special Session Proposal
+    datetime: '2026-11-27T23:59:00-12:00'
+    precision: datetime
+    timezone: AoE
+    status: active
+  - id: tutorial-proposal
+    type: proposal
+    label: Tutorial Proposal
+    datetime: '2026-11-27T23:59:00-12:00'
+    precision: datetime
+    timezone: AoE
+    status: active
+  - id: demo-proposal
+    type: proposal
+    label: Demo Proposal
+    datetime: '2026-11-27T23:59:00-12:00'
+    precision: datetime
+    timezone: AoE
+    status: active
+  - id: panel-proposal
+    type: proposal
+    label: Panel Proposal
+    datetime: '2026-11-27T23:59:00-12:00'
+    precision: datetime
+    timezone: AoE
     status: active

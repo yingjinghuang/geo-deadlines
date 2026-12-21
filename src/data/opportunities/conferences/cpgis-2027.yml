@@ -22,7 +22,7 @@ sources:
   - label: "Conference organizer website (announced in original CFP)"
     url: "https://www.cpgis2027.com/"
     kind: official
-last_verified: "2026-12-14"
+last_verified: "2026-12-21"
 event:
   start: "2027-07-09"
   end: "2027-07-11"
@@ -60,7 +60,7 @@ deadlines:
     note: "Two separate submission routes are offered: full-paper proceedings or abstract-only presentation. No exact submission time/timezone is published."
   - id: notification
     type: notification
-    label: "Abstract / Full-Paper Acceptance"
+    label: "Abstract Acceptance"
     datetime: "2027-04-15"
     precision: date
     timezone: null
@@ -69,6 +69,20 @@ deadlines:
     type: registration
     label: "Early Registration"
     datetime: "2027-05-15"
+    precision: date
+    timezone: null
+    status: active
+  - id: proceedings-decision
+    type: notification
+    label: Full-Paper Proceedings Decision
+    datetime: '2027-04-15'
+    precision: date
+    timezone: null
+    status: active
+  - id: registration-opening
+    type: other
+    label: Registration Opens
+    datetime: '2027-04-30'
     precision: date
     timezone: null
     status: active

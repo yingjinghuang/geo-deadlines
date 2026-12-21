@@ -23,7 +23,7 @@ sources:
   - label: "Official ScienceDirect call-for-papers index"
     url: "https://www.sciencedirect.com/browse/calls-for-papers"
     kind: publisher
-last_verified: "2026-12-09"
+last_verified: "2026-12-21"
 guest_editors:
   - name: "Hao Li"
   - name: "Steffen Knoblauch"

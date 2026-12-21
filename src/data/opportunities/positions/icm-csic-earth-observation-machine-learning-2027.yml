@@ -1,0 +1,34 @@
+title: ML engineer/Researcher for Earth Observation
+type: position
+year: 2027
+description: An 18-month role using satellite observations and deep learning to correct ocean surface wind
+  estimates. Apply by sending a CV and motivation letter as specified by ICM.
+scope: core
+topics:
+- machine-learning
+- earth-observation
+- remote-sensing
+short_name: ICM-CSIC Earth Observation ML
+position_category: research_staff
+organizations:
+- Institut de Ciències del Mar (CSIC)
+location:
+  mode: hybrid
+  city: Barcelona
+  country: Spain
+  country_code: ES
+website: https://www.icm.csic.es/en/calls/ml-engineerresearcher-earth-observation
+sources:
+- label: Employer vacancy
+  url: https://www.icm.csic.es/en/calls/ml-engineerresearcher-earth-observation
+  kind: official
+last_verified: '2026-12-21'
+deadlines:
+- id: application
+  type: application
+  label: Application
+  datetime: '2027-01-20'
+  precision: date
+  timezone: null
+  status: active
+  primary: true
