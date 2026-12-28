@@ -13,7 +13,7 @@ sources:
   - label: "Official Taylor & Francis article collection"
     url: "https://callforpapers.taylorandfrancis.com/article_collections/advancing-geoai-from-machine-learning-to-foundation-models-for-explainable-and-generative-geospatial-intelligence/"
     kind: publisher
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 guest_editors:
   - name: "Ali Mansourian"
   - name: "Maria A. Brovelli"

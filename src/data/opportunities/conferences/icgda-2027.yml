@@ -16,7 +16,7 @@ sources:
   - label: "Official ICGDA 2027 website and important dates"
     url: "https://www.icgda.org/"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: "2027-04-05"
   end: "2027-04-07"
@@ -33,7 +33,7 @@ deadlines:
   - id: paper
     type: full_paper
     label: "Paper Submission"
-    datetime: "2026-12-20"
+    datetime: "2027-01-25"
     precision: date
     timezone: null
     status: active
@@ -42,21 +42,21 @@ deadlines:
   - id: notification
     type: notification
     label: "Acceptance Notification"
-    datetime: "2027-01-20"
+    datetime: "2027-02-25"
     precision: date
     timezone: null
     status: active
   - id: registration
     type: registration
     label: "Registration"
-    datetime: "2027-01-30"
+    datetime: "2027-03-05"
     precision: date
     timezone: null
     status: active
   - id: camera-ready
     type: camera_ready
     label: "Camera-ready Paper"
-    datetime: "2027-01-30"
+    datetime: "2027-03-05"
     precision: date
     timezone: null
     status: active

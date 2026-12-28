@@ -21,7 +21,13 @@ sources:
   - label: "OpenStreetMap Foundation State of the Map Organizing Committee"
     url: "https://osmfoundation.org/wiki/StateoftheMap_Organizing_Committee"
     kind: official
-last_verified: "2026-12-21"
+  - label: Organizer logo competition
+    url: https://blog.openstreetmap.org/2026/11/16/call-for-sotm-2027-logo-designs/
+    kind: official
+  - label: Bogotá event dates
+    url: https://blog.openstreetmap.org/2026/11/15/announcing-sotm-2027-in-bogota/
+    kind: official
+last_verified: "2026-12-28"
 event:
   start: "2027-07-02"
   end: "2027-07-04"
@@ -34,6 +40,13 @@ location:
 organizations:
   - "OpenStreetMap Foundation"
 deadlines:
+  - id: logo
+    type: proposal
+    label: "Conference Logo Proposal"
+    datetime: "2026-12-13T23:59:00Z"
+    precision: datetime
+    timezone: UTC
+    status: active
   - id: proposal
     type: other
     label: "Call for Proposals"

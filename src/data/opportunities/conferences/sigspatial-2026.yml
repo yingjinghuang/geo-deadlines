@@ -38,7 +38,7 @@ sources:
   - label: "Official GIS Cup page"
     url: "https://sigspatial2026.sigspatial.org/giscup.html"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: "2026-11-03"
   end: "2026-11-06"

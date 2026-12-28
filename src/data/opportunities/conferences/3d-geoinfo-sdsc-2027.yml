@@ -21,7 +21,7 @@ sources:
   - label: "Official 3D GeoInfo | SDSC 2027 website and key deadlines"
     url: "https://georabat2027.com/"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: "2027-10-04"
   end: "2027-10-08"

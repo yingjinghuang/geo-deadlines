@@ -1,0 +1,20 @@
+title: "Advancing Earth Observation with NISAR: Early Results in Data Processing, Geophysical Interpretation, and Multi-Source Synthesis"
+type: special_issue
+year: 2026
+scope: core
+description: "Research using NISAR radar observations, including processing methods, geophysical interpretation and integration with other sensors."
+topics: [remote-sensing, earth-observation]
+journal: {name: "Geo-spatial Information Science", publisher: "Taylor & Francis"}
+website: "https://think.taylorandfrancis.com/special_issues/advancing-earth-observation-with-nisar-early-results-in-data-processing-geophysical-interpretation-and-multi-source-synthesis/"
+sources:
+  - {label: "Publisher call for papers", url: "https://think.taylorandfrancis.com/special_issues/advancing-earth-observation-with-nisar-early-results-in-data-processing-geophysical-interpretation-and-multi-source-synthesis/", kind: publisher}
+last_verified: "2026-12-28"
+deadlines:
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript Submission"
+    datetime: "2026-12-31"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

@@ -1,0 +1,60 @@
+title: "Conference for Applied Geoinformatics"
+short_name: AGIT 2027
+series: AGIT
+type: conference
+year: 2027
+scope: core
+description: "Salzburg conference on applied geoinformatics with separate short paper, workshop, pitch and poster tracks."
+topics: [giscience, geoai, earth-observation, geovisualization]
+website: https://agit.at/en/
+sources:
+  - {label: "Organizer call for submissions", url: "https://agit.at/en/submissions/", kind: official}
+  - {label: "Organizer key dates", url: "https://agit.at/en/key-dates-2/", kind: official}
+  - {label: "Conference program", url: "https://agit.at/en/agit-program27/", kind: official}
+last_verified: "2026-12-28"
+organizations: ["University of Salzburg"]
+location: {mode: in_person, city: Salzburg, country: Austria, country_code: AT}
+event: {start: "2027-07-06", end: "2027-07-08"}
+deadlines:
+  - id: short-paper
+    type: short_paper
+    label: "Short Paper"
+    datetime: "2027-02-15"
+    precision: date
+    timezone: null
+    status: active
+    note: "The dedicated 2027 submission instructions give 2027. The summary dates page prints 2026."
+  - id: workshop
+    type: proposal
+    label: "Workshop Abstract"
+    datetime: "2027-03-01"
+    precision: date
+    timezone: null
+    status: active
+  - id: pitch
+    type: abstract
+    label: "Short Presentation Abstract"
+    datetime: "2027-03-15"
+    precision: date
+    timezone: null
+    status: active
+  - id: poster
+    type: poster
+    label: "Poster Abstract"
+    datetime: "2027-04-15"
+    precision: date
+    timezone: null
+    status: active
+  - id: registration
+    type: registration
+    label: "Early-bird Registration"
+    datetime: "2027-05-03"
+    precision: date
+    timezone: null
+    status: active
+  - id: final-poster
+    type: camera_ready
+    label: "Final Poster"
+    datetime: "TBD"
+    timezone: null
+    status: active
