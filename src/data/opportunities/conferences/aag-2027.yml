@@ -20,7 +20,7 @@ sources:
   - label: "Official AAG 2027 submission portal"
     url: "https://aag.secure-platform.com/aag2027/"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: "2027-02-08"
   end: "2027-02-12"
@@ -33,6 +33,13 @@ location:
 organizations:
   - "American Association of Geographers"
 deadlines:
+  - id: panelist
+    type: other
+    label: "Panelist Submission"
+    datetime: "2026-12-17"
+    precision: date
+    timezone: null
+    status: active
   - id: abstract
     type: abstract
     label: "Abstract Submission"

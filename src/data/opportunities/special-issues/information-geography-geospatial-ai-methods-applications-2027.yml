@@ -20,7 +20,7 @@ sources:
   - label: Publisher CFP index listing the exact title and manuscript deadline
     url: https://www.sciencedirect.com/browse/calls-for-papers?subject=tourism
     kind: publisher
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 guest_editors:
   - name: "Xiao Huang"
   - name: "Cai Wu"
@@ -35,4 +35,4 @@ deadlines:
     timezone: null
     status: active
     primary: true
-    note: "The publisher deadline could not be reconfirmed on 14 December 2026."
+    note: "The publisher CFP index lists this title, its four guest editors and 31 July 2027."

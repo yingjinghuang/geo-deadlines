@@ -21,7 +21,7 @@ sources:
   - label: "Official CHI 2027 dates for all author categories"
     url: "https://chi2027.acm.org/"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: "2027-05-10"
   end: "2027-05-14"
@@ -42,6 +42,41 @@ tracks:
   - "Meet-Ups"
   - "Student Research Competition"
 deadlines:
+  - id: e-rights
+    type: other
+    label: "E-Rights Completion"
+    datetime: "2027-01-07"
+    precision: date
+    timezone: null
+    status: active
+  - id: taps
+    type: camera_ready
+    label: "TAPS Source Upload"
+    datetime: "2027-01-14"
+    precision: date
+    timezone: null
+    status: active
+  - id: pub-ready
+    type: camera_ready
+    label: "Publication-ready Files"
+    datetime: "2027-02-18"
+    precision: date
+    timezone: null
+    status: active
+  - id: registration
+    type: registration
+    label: "Conference Registration for Authors"
+    datetime: "2027-03-04"
+    precision: date
+    timezone: null
+    status: active
+  - id: video
+    type: other
+    label: "Video Presentation"
+    datetime: "2027-03-04"
+    precision: date
+    timezone: null
+    status: active
   - id: full-paper
     type: full_paper
     label: "Full Paper"

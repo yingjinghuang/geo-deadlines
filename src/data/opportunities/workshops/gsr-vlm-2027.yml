@@ -3,7 +3,7 @@ short_name: "GSR-VLM 2027"
 type: "workshop"
 series: "GSR-VLM"
 year: 2027
-description: "AAAI-27 workshop on spatial perception, geometric representations and grounded reasoning in vision-language models, including navigation and embodied AI. It is listed in AAAI's accepted workshop program as W18 on 22 February 2027. The workshop-specific submission dates remain from the directly inspected 17 November call because that site could not be re-retrieved on 27 November."
+description: "AAAI-27 workshop on spatial perception, geometric representations and grounded reasoning in vision-language models, including navigation and embodied AI. It is listed in AAAI's accepted workshop program as W18 on 22 February 2027. The host schedule assigns W18 to Monday even though the workshop site still lists its day as TBA."
 scope: "adjacent"
 topics:
   - "spatial-computing"
@@ -16,9 +16,9 @@ sources:
     url: "https://gsr-vlm.org/"
     kind: "official"
   - label: "AAAI accepted workshop program"
-    url: "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/"
+    url: "https://aaai.org/conference/aaai/aaai-27/workshop-program/"
     kind: "official"
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 location:
   mode: "in_person"
   city: "Montréal"

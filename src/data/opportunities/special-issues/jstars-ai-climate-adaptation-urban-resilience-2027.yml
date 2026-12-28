@@ -1,0 +1,27 @@
+title: "AI-Enabled Remote Sensing for Climate Change Adaptation and Urban Environmental Resilience"
+type: special_issue
+year: 2027
+scope: core
+description: "Remote sensing and AI methods for urban climate adaptation and environmental resilience."
+topics: [remote-sensing, earth-observation, geoai]
+journal: {name: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing", publisher: "IEEE"}
+website: "https://www.grss-ieee.org/wp-content/uploads/2026/12/JSTARS_CfP_AI-Enabled-Remote-Sensing.pdf"
+sources:
+  - {label: "Publisher call for papers", url: "https://www.grss-ieee.org/wp-content/uploads/2026/12/JSTARS_CfP_AI-Enabled-Remote-Sensing.pdf", kind: publisher}
+last_verified: "2026-12-28"
+deadlines:
+  - id: opening
+    type: other
+    label: "Submissions Open"
+    datetime: "2027-01-01"
+    precision: date
+    timezone: null
+    status: active
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript Submission"
+    datetime: "2027-12-31"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

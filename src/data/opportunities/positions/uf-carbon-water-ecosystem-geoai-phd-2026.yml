@@ -18,7 +18,10 @@ sources:
   - label: "Official UF Ecosystem Service and Geospatial AI Lab recruiting page"
     url: "https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/"
     kind: official
-last_verified: "2026-12-21"
+  - label: Lab's funded Fall 2027 call
+    url: https://changzhao-geods.github.io/Ecosystem-Services-GeoAI-Lab/docs/PhD_Opportunities_Fall2027_UF_Zhao_Qiu.pdf
+    kind: announcement
+last_verified: "2026-12-28"
 location:
   mode: in_person
   city: "Gainesville"

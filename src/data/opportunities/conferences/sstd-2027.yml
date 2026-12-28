@@ -16,7 +16,7 @@ sources:
   - label: "Official SSTD 2027 homepage and CFP timetable"
     url: "https://sstdconf27.github.io/"
     kind: official
-last_verified: "2026-12-21"
+last_verified: "2026-12-28"
 event:
   start: '2027-08-09'
   end: '2027-08-11'

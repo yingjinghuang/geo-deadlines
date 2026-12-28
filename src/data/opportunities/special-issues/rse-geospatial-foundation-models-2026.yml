@@ -1,0 +1,27 @@
+title: "Geospatial Foundation Models for Advancing Remote Sensing of Environment"
+type: special_issue
+year: 2026
+scope: core
+description: "Research on foundation models for measuring and explaining environmental change across sensors and regions."
+topics: [remote-sensing, earth-observation, geoai]
+journal: {name: "Remote Sensing of Environment", publisher: "Elsevier"}
+website: "https://www.sciencedirect.com/special-issue/330054/geospatial-foundation-models-for-advancing-remote-sensing-of-environment"
+sources:
+  - {label: "Publisher call for papers", url: "https://www.sciencedirect.com/special-issue/330054/geospatial-foundation-models-for-advancing-remote-sensing-of-environment", kind: publisher}
+last_verified: "2026-12-28"
+deadlines:
+  - id: opening
+    type: other
+    label: "Submissions Open"
+    datetime: "2026-01-30"
+    precision: date
+    timezone: null
+    status: active
+  - id: manuscript
+    type: special_issue_manuscript
+    label: "Manuscript Submission"
+    datetime: "2026-12-31"
+    precision: date
+    timezone: null
+    status: active
+    primary: true

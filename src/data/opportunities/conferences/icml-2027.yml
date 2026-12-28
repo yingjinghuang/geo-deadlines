@@ -20,8 +20,54 @@ sources:
   - label: Official ICML 2027 dates and deadlines
     url: https://icml.cc/Conferences/2027/Dates
     kind: official
-last_verified: "2026-12-21"
+  - label: Official post-conference workshop call
+    url: https://icml.cc/Conferences/2027/CallForWorkshops
+    kind: official
+last_verified: "2026-12-28"
 deadlines:
+  - id: openreview-account
+    type: other
+    label: "Suggested OpenReview Account Creation"
+    datetime: "2026-12-31T23:59:00-12:00"
+    precision: datetime
+    timezone: AoE
+    status: active
+  - id: workshop-open
+    type: other
+    label: "Workshop Proposals Open"
+    datetime: "2027-01-04"
+    precision: date
+    timezone: null
+    status: active
+  - id: workshop-proposal
+    type: proposal
+    label: "Workshop Proposal"
+    datetime: "2027-01-29T23:59:00-12:00"
+    precision: datetime
+    timezone: AoE
+    status: active
+  - id: workshop-decision
+    type: notification
+    label: "Workshop Proposal Decision"
+    datetime: "2027-02-26"
+    precision: date
+    timezone: null
+    status: active
+  - id: workshop-contributions
+    type: other
+    label: "Suggested Workshop Contribution Date"
+    datetime: "2027-04-30T23:59:00-12:00"
+    precision: datetime
+    timezone: AoE
+    status: active
+    note: "Individual workshop calls determine their own submission deadlines."
+  - id: workshop-notice
+    type: notification
+    label: "Universal Workshop Notification Deadline"
+    datetime: "2027-06-01T23:59:00-12:00"
+    precision: datetime
+    timezone: AoE
+    status: active
   - id: submission-opens
     type: other
     label: Submission Site Opens
