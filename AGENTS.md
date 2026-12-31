@@ -251,19 +251,24 @@ A substantive update is not complete after cleaning existing records.
 
 Search broadly for **new, relevant deadlines that are not yet in the repository**.
 
-### Conferences and workshops
+### Shared search terms
 
-Search for current and upcoming calls across:
+Use the following terms in two separate searches, one for conference and workshop calls and one for recruitment. Apply the source and admission rules for each search independently.
 
 - GIScience;
 - GeoAI;
 - geoinformatics;
+- urban analytics;
+- mobility.
+
+### Conferences and workshops
+
+Search for current and upcoming calls using the [shared terms](#shared-search-terms) and these additional topics.
+
 - cartography;
 - spatial computing;
 - spatial databases;
 - remote sensing / Earth observation;
-- urban analytics;
-- mobility;
 - spatial cognition;
 - geographic HCI;
 - adjacent AI / ML / CV venues with strong geospatial relevance.
@@ -281,20 +286,15 @@ Search separately for:
 
 Search university HR portals, departments, labs, faculty pages, current vacancy indexes, and public PI/lab recruiting announcements.
 
-Important keyword families include:
+Use the [shared terms](#shared-search-terms) and these additional keyword families.
 
-- GeoAI;
-- GIScience;
 - geospatial;
 - spatial data science;
 - Earth observation;
 - remote sensing;
-- urban analytics;
-- mobility;
 - digital twins;
 - spatial statistics;
-- geographic information science;
-- geoinformatics.
+- geographic information science.
 
 Do not rely only on job titles. Read the description.
 
